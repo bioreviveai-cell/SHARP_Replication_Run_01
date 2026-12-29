@@ -21,7 +21,16 @@ Files inspected:
 - LCC nodes: 18,208
 - LCC edges: 524,155
 
-Note: 13 nodes occur only in self-loop rows and become isolated after removal.
+Connected-component breakdown after self-loop removal:
+- Total components: 15
+- Largest component: 18,208 nodes
+- One additional component: 2 nodes
+- Isolated components: 13 (one node each)
+- Nodes outside the LCC: 15
+
+The earlier count of 2 represented only the non-isolated components.
+NetworkX retains the 13 self-loop-only nodes as isolated nodes after
+their self-loop edges are removed.
 
 ## Original distance calculation
 The notebook calls:
