@@ -1,0 +1,27 @@
+{
+  "source": "references/original_repositories/Longevity-module/data/Gene_hallmarks.csv",
+  "network": "data/processed/ppi_2022_lcc.graphml",
+  "confidence_rule": "confidence <= level",
+  "excluded_group": "other",
+  "network_filter": "intersection with PPI largest connected component",
+  "confidence_levels": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "hallmark_groups": [
+    "Altered intercellular communication",
+    "Cell senescence",
+    "Changes in the extracellular matrix structure",
+    "Deregulated nutrient sensing",
+    "Disabled macroautophagy",
+    "Epigenetic alterations",
+    "Exhaustion of stem cells",
+    "Genomic instability",
+    "Loss of proteostasis",
+    "Mitochondrial dysfunction",
+    "Telomere attrition"
+  ]
+}

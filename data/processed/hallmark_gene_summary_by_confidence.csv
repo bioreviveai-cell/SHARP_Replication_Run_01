@@ -1,0 +1,56 @@
+confidence_level,hallmark,unique_genes,genes_in_ppi_lcc,genes_outside_ppi_lcc
+1,Altered intercellular communication,9,9,0
+1,Cell senescence,5,5,0
+1,Changes in the extracellular matrix structure,0,0,0
+1,Deregulated nutrient sensing,10,10,0
+1,Disabled macroautophagy,0,0,0
+1,Epigenetic alterations,8,8,0
+1,Exhaustion of stem cells,0,0,0
+1,Genomic instability,3,3,0
+1,Loss of proteostasis,3,3,0
+1,Mitochondrial dysfunction,3,3,0
+1,Telomere attrition,1,1,0
+2,Altered intercellular communication,24,24,0
+2,Cell senescence,7,7,0
+2,Changes in the extracellular matrix structure,0,0,0
+2,Deregulated nutrient sensing,19,19,0
+2,Disabled macroautophagy,3,3,0
+2,Epigenetic alterations,23,23,0
+2,Exhaustion of stem cells,0,0,0
+2,Genomic instability,9,9,0
+2,Loss of proteostasis,5,5,0
+2,Mitochondrial dysfunction,12,12,0
+2,Telomere attrition,1,1,0
+3,Altered intercellular communication,37,37,0
+3,Cell senescence,14,14,0
+3,Changes in the extracellular matrix structure,1,1,0
+3,Deregulated nutrient sensing,29,29,0
+3,Disabled macroautophagy,9,9,0
+3,Epigenetic alterations,56,56,0
+3,Exhaustion of stem cells,10,10,0
+3,Genomic instability,23,23,0
+3,Loss of proteostasis,20,20,0
+3,Mitochondrial dysfunction,37,37,0
+3,Telomere attrition,6,6,0
+4,Altered intercellular communication,63,63,0
+4,Cell senescence,28,28,0
+4,Changes in the extracellular matrix structure,9,9,0
+4,Deregulated nutrient sensing,38,38,0
+4,Disabled macroautophagy,9,9,0
+4,Epigenetic alterations,93,93,0
+4,Exhaustion of stem cells,14,14,0
+4,Genomic instability,51,51,0
+4,Loss of proteostasis,33,33,0
+4,Mitochondrial dysfunction,54,54,0
+4,Telomere attrition,16,16,0
+5,Altered intercellular communication,310,310,0
+5,Cell senescence,47,47,0
+5,Changes in the extracellular matrix structure,58,58,0
+5,Deregulated nutrient sensing,90,90,0
+5,Disabled macroautophagy,37,37,0
+5,Epigenetic alterations,487,487,0
+5,Exhaustion of stem cells,49,49,0
+5,Genomic instability,221,221,0
+5,Loss of proteostasis,208,208,0
+5,Mitochondrial dysfunction,256,256,0
+5,Telomere attrition,35,35,0

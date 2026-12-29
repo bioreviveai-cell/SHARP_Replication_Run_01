@@ -1,0 +1,14 @@
+{
+  "input_file": "references/original_repositories/Longevity-module/data/PPI_2022.csv",
+  "csv_rows": 531597,
+  "nodes_before_self_loop_removal": 18223,
+  "self_loop_edges_removed": 7441,
+  "nodes_after_self_loop_removal": 18223,
+  "edges_after_self_loop_removal": 524156,
+  "connected_components": 15,
+  "lcc_nodes": 18208,
+  "lcc_edges": 524155,
+  "nodes_outside_lcc": 15,
+  "directed": false,
+  "weighted": false
+}

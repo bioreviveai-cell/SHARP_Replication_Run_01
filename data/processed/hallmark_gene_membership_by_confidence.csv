@@ -1,0 +1,2594 @@
+confidence_level,hallmark,gene,in_ppi_lcc
+1,Altered intercellular communication,ADRA1A,True
+1,Altered intercellular communication,AGTR1,True
+1,Altered intercellular communication,AKT1,True
+1,Altered intercellular communication,IGF1R,True
+1,Altered intercellular communication,KL,True
+1,Altered intercellular communication,NFKBIA,True
+1,Altered intercellular communication,PTEN,True
+1,Altered intercellular communication,SIRT1,True
+1,Altered intercellular communication,UCP2,True
+1,Cell senescence,IGF1R,True
+1,Cell senescence,PTEN,True
+1,Cell senescence,SIRT1,True
+1,Cell senescence,SIRT6,True
+1,Cell senescence,TERT,True
+1,Deregulated nutrient sensing,AKT1,True
+1,Deregulated nutrient sensing,GH1,True
+1,Deregulated nutrient sensing,GHR,True
+1,Deregulated nutrient sensing,GHRHR,True
+1,Deregulated nutrient sensing,IGF1R,True
+1,Deregulated nutrient sensing,INSR,True
+1,Deregulated nutrient sensing,IRS2,True
+1,Deregulated nutrient sensing,KL,True
+1,Deregulated nutrient sensing,RPS6KB1,True
+1,Deregulated nutrient sensing,SIRT1,True
+1,Epigenetic alterations,AKT1,True
+1,Epigenetic alterations,NFKBIA,True
+1,Epigenetic alterations,PPARG,True
+1,Epigenetic alterations,SIRT1,True
+1,Epigenetic alterations,SIRT6,True
+1,Epigenetic alterations,TXN,True
+1,Epigenetic alterations,UCP1,True
+1,Epigenetic alterations,VEGFA,True
+1,Genomic instability,SIRT1,True
+1,Genomic instability,SIRT6,True
+1,Genomic instability,TERT,True
+1,Loss of proteostasis,AKT1,True
+1,Loss of proteostasis,PAPPA,True
+1,Loss of proteostasis,SIRT1,True
+1,Mitochondrial dysfunction,AKT1,True
+1,Mitochondrial dysfunction,TERT,True
+1,Mitochondrial dysfunction,TXN,True
+1,Telomere attrition,TERT,True
+2,Altered intercellular communication,ADRA1A,True
+2,Altered intercellular communication,AGTR1,True
+2,Altered intercellular communication,AKT1,True
+2,Altered intercellular communication,ALB,True
+2,Altered intercellular communication,ATG5,True
+2,Altered intercellular communication,BECN1,True
+2,Altered intercellular communication,CEBPB,True
+2,Altered intercellular communication,CTF1,True
+2,Altered intercellular communication,FGF21,True
+2,Altered intercellular communication,GDF15,True
+2,Altered intercellular communication,GHRH,True
+2,Altered intercellular communication,IGF1R,True
+2,Altered intercellular communication,IKBKB,True
+2,Altered intercellular communication,KL,True
+2,Altered intercellular communication,MIF,True
+2,Altered intercellular communication,MTOR,True
+2,Altered intercellular communication,NFKBIA,True
+2,Altered intercellular communication,NLRP3,True
+2,Altered intercellular communication,NUDT1,True
+2,Altered intercellular communication,PCK1,True
+2,Altered intercellular communication,PTEN,True
+2,Altered intercellular communication,SIRT1,True
+2,Altered intercellular communication,TRPV1,True
+2,Altered intercellular communication,UCP2,True
+2,Cell senescence,IGF1R,True
+2,Cell senescence,MIF,True
+2,Cell senescence,PAWR,True
+2,Cell senescence,PTEN,True
+2,Cell senescence,SIRT1,True
+2,Cell senescence,SIRT6,True
+2,Cell senescence,TERT,True
+2,Deregulated nutrient sensing,AKT1,True
+2,Deregulated nutrient sensing,AKT2,True
+2,Deregulated nutrient sensing,GH1,True
+2,Deregulated nutrient sensing,GHR,True
+2,Deregulated nutrient sensing,GHRH,True
+2,Deregulated nutrient sensing,GHRHR,True
+2,Deregulated nutrient sensing,IGF1,True
+2,Deregulated nutrient sensing,IGF1R,True
+2,Deregulated nutrient sensing,IGFBP2,True
+2,Deregulated nutrient sensing,INSR,True
+2,Deregulated nutrient sensing,IRS1,True
+2,Deregulated nutrient sensing,IRS2,True
+2,Deregulated nutrient sensing,KL,True
+2,Deregulated nutrient sensing,MTOR,True
+2,Deregulated nutrient sensing,PIK3CA,True
+2,Deregulated nutrient sensing,PRKAR2B,True
+2,Deregulated nutrient sensing,RPS6KB1,True
+2,Deregulated nutrient sensing,SHC1,True
+2,Deregulated nutrient sensing,SIRT1,True
+2,Disabled macroautophagy,ATG5,True
+2,Disabled macroautophagy,BECN1,True
+2,Disabled macroautophagy,CISD2,True
+2,Epigenetic alterations,AKT1,True
+2,Epigenetic alterations,CAV1,True
+2,Epigenetic alterations,CEBPB,True
+2,Epigenetic alterations,FST,True
+2,Epigenetic alterations,IGF1,True
+2,Epigenetic alterations,IKBKB,True
+2,Epigenetic alterations,MYC,True
+2,Epigenetic alterations,NFKBIA,True
+2,Epigenetic alterations,NLRP3,True
+2,Epigenetic alterations,NRIP1,True
+2,Epigenetic alterations,PAWR,True
+2,Epigenetic alterations,PER2,True
+2,Epigenetic alterations,PIK3CA,True
+2,Epigenetic alterations,POU1F1,True
+2,Epigenetic alterations,PPARG,True
+2,Epigenetic alterations,PROP1,True
+2,Epigenetic alterations,SIRT1,True
+2,Epigenetic alterations,SIRT6,True
+2,Epigenetic alterations,TOPORS,True
+2,Epigenetic alterations,TRPV1,True
+2,Epigenetic alterations,TXN,True
+2,Epigenetic alterations,UCP1,True
+2,Epigenetic alterations,VEGFA,True
+2,Genomic instability,BUB1B,True
+2,Genomic instability,CSNK1E,True
+2,Genomic instability,MTOR,True
+2,Genomic instability,MYC,True
+2,Genomic instability,NUDT1,True
+2,Genomic instability,SIRT1,True
+2,Genomic instability,SIRT6,True
+2,Genomic instability,TERT,True
+2,Genomic instability,TOPORS,True
+2,Loss of proteostasis,AKT1,True
+2,Loss of proteostasis,PAPPA,True
+2,Loss of proteostasis,PLAU,True
+2,Loss of proteostasis,SIRT1,True
+2,Loss of proteostasis,TOPORS,True
+2,Mitochondrial dysfunction,AKT1,True
+2,Mitochondrial dysfunction,ATG5,True
+2,Mitochondrial dysfunction,BECN1,True
+2,Mitochondrial dysfunction,CAT,True
+2,Mitochondrial dysfunction,CISD2,True
+2,Mitochondrial dysfunction,COQ7,True
+2,Mitochondrial dysfunction,CYB5R3,True
+2,Mitochondrial dysfunction,G6PD,True
+2,Mitochondrial dysfunction,GPX4,True
+2,Mitochondrial dysfunction,SURF1,True
+2,Mitochondrial dysfunction,TERT,True
+2,Mitochondrial dysfunction,TXN,True
+2,Telomere attrition,TERT,True
+3,Altered intercellular communication,ADRA1A,True
+3,Altered intercellular communication,AGTR1,True
+3,Altered intercellular communication,AKT1,True
+3,Altered intercellular communication,ALB,True
+3,Altered intercellular communication,ATG5,True
+3,Altered intercellular communication,BECN1,True
+3,Altered intercellular communication,CEBPB,True
+3,Altered intercellular communication,CHRNA7,True
+3,Altered intercellular communication,CTF1,True
+3,Altered intercellular communication,EZH2,True
+3,Altered intercellular communication,FGF21,True
+3,Altered intercellular communication,FOXO1,True
+3,Altered intercellular communication,FOXO3,True
+3,Altered intercellular communication,GDF15,True
+3,Altered intercellular communication,GHRH,True
+3,Altered intercellular communication,IGF1R,True
+3,Altered intercellular communication,IKBKB,True
+3,Altered intercellular communication,INS,True
+3,Altered intercellular communication,ITGB1,True
+3,Altered intercellular communication,KL,True
+3,Altered intercellular communication,MAPK8,True
+3,Altered intercellular communication,MIF,True
+3,Altered intercellular communication,MTOR,True
+3,Altered intercellular communication,NFKBIA,True
+3,Altered intercellular communication,NLRP3,True
+3,Altered intercellular communication,NOTCH1,True
+3,Altered intercellular communication,NOTCH2,True
+3,Altered intercellular communication,NUDT1,True
+3,Altered intercellular communication,PCK1,True
+3,Altered intercellular communication,PIK3CD,True
+3,Altered intercellular communication,PTEN,True
+3,Altered intercellular communication,RICTOR,True
+3,Altered intercellular communication,SIRT1,True
+3,Altered intercellular communication,TGFB1,True
+3,Altered intercellular communication,TP53,True
+3,Altered intercellular communication,TRPV1,True
+3,Altered intercellular communication,UCP2,True
+3,Cell senescence,AKT3,True
+3,Cell senescence,ATR,True
+3,Cell senescence,IGF1R,True
+3,Cell senescence,MAPK10,True
+3,Cell senescence,MAPK14,True
+3,Cell senescence,MAPK8,True
+3,Cell senescence,MAPK9,True
+3,Cell senescence,MIF,True
+3,Cell senescence,PAWR,True
+3,Cell senescence,PTEN,True
+3,Cell senescence,SIRT1,True
+3,Cell senescence,SIRT6,True
+3,Cell senescence,TERT,True
+3,Cell senescence,TP53,True
+3,Changes in the extracellular matrix structure,TGFB1,True
+3,Deregulated nutrient sensing,AKT1,True
+3,Deregulated nutrient sensing,AKT2,True
+3,Deregulated nutrient sensing,AKT3,True
+3,Deregulated nutrient sensing,FOXO1,True
+3,Deregulated nutrient sensing,FOXO4,True
+3,Deregulated nutrient sensing,GH1,True
+3,Deregulated nutrient sensing,GHR,True
+3,Deregulated nutrient sensing,GHRH,True
+3,Deregulated nutrient sensing,GHRHR,True
+3,Deregulated nutrient sensing,GSK3A,True
+3,Deregulated nutrient sensing,GSK3B,True
+3,Deregulated nutrient sensing,HIF1A,True
+3,Deregulated nutrient sensing,IGF1,True
+3,Deregulated nutrient sensing,IGF1R,True
+3,Deregulated nutrient sensing,IGF2,True
+3,Deregulated nutrient sensing,IGFBP2,True
+3,Deregulated nutrient sensing,INS,True
+3,Deregulated nutrient sensing,INSR,True
+3,Deregulated nutrient sensing,IRS1,True
+3,Deregulated nutrient sensing,IRS2,True
+3,Deregulated nutrient sensing,KL,True
+3,Deregulated nutrient sensing,MTOR,True
+3,Deregulated nutrient sensing,PIK3CA,True
+3,Deregulated nutrient sensing,PRKAR2B,True
+3,Deregulated nutrient sensing,RICTOR,True
+3,Deregulated nutrient sensing,RPS6KB1,True
+3,Deregulated nutrient sensing,SHC1,True
+3,Deregulated nutrient sensing,SIRT1,True
+3,Deregulated nutrient sensing,TELO2,True
+3,Disabled macroautophagy,ATG5,True
+3,Disabled macroautophagy,BECN1,True
+3,Disabled macroautophagy,CISD2,True
+3,Disabled macroautophagy,FOXO1,True
+3,Disabled macroautophagy,PIK3CB,True
+3,Disabled macroautophagy,SIRT2,True
+3,Disabled macroautophagy,SQSTM1,True
+3,Disabled macroautophagy,TP53,True
+3,Disabled macroautophagy,VCP,True
+3,Epigenetic alterations,AKT1,True
+3,Epigenetic alterations,CAV1,True
+3,Epigenetic alterations,CEBPB,True
+3,Epigenetic alterations,E2F1,True
+3,Epigenetic alterations,EGR1,True
+3,Epigenetic alterations,EIF5A,True
+3,Epigenetic alterations,EZH2,True
+3,Epigenetic alterations,FOXO1,True
+3,Epigenetic alterations,FOXO3,True
+3,Epigenetic alterations,FOXO4,True
+3,Epigenetic alterations,FST,True
+3,Epigenetic alterations,GLO1,True
+3,Epigenetic alterations,GSK3A,True
+3,Epigenetic alterations,HDAC1,True
+3,Epigenetic alterations,HDAC2,True
+3,Epigenetic alterations,HIF1A,True
+3,Epigenetic alterations,HSF1,True
+3,Epigenetic alterations,IGF1,True
+3,Epigenetic alterations,IGF2,True
+3,Epigenetic alterations,IKBKB,True
+3,Epigenetic alterations,JAK2,True
+3,Epigenetic alterations,MAPK14,True
+3,Epigenetic alterations,MXD1,True
+3,Epigenetic alterations,MYC,True
+3,Epigenetic alterations,NFE2L1,True
+3,Epigenetic alterations,NFKBIA,True
+3,Epigenetic alterations,NLRP3,True
+3,Epigenetic alterations,NOTCH1,True
+3,Epigenetic alterations,NOTCH2,True
+3,Epigenetic alterations,NOTCH3,True
+3,Epigenetic alterations,NRIP1,True
+3,Epigenetic alterations,PAWR,True
+3,Epigenetic alterations,PER2,True
+3,Epigenetic alterations,PIK3CA,True
+3,Epigenetic alterations,POU1F1,True
+3,Epigenetic alterations,PPARG,True
+3,Epigenetic alterations,PPARGC1A,True
+3,Epigenetic alterations,PROP1,True
+3,Epigenetic alterations,SIRT1,True
+3,Epigenetic alterations,SIRT2,True
+3,Epigenetic alterations,SIRT6,True
+3,Epigenetic alterations,SNAI1,True
+3,Epigenetic alterations,SNAI2,True
+3,Epigenetic alterations,SOD2,True
+3,Epigenetic alterations,SQSTM1,True
+3,Epigenetic alterations,TCF3,True
+3,Epigenetic alterations,TGFB1,True
+3,Epigenetic alterations,TOPORS,True
+3,Epigenetic alterations,TP53,True
+3,Epigenetic alterations,TRPV1,True
+3,Epigenetic alterations,TXN,True
+3,Epigenetic alterations,UCP1,True
+3,Epigenetic alterations,VEGFA,True
+3,Epigenetic alterations,VHL,True
+3,Epigenetic alterations,XRCC6,True
+3,Epigenetic alterations,YAP1,True
+3,Exhaustion of stem cells,ACE,True
+3,Exhaustion of stem cells,EZH2,True
+3,Exhaustion of stem cells,FOXO1,True
+3,Exhaustion of stem cells,FOXO3,True
+3,Exhaustion of stem cells,FOXO4,True
+3,Exhaustion of stem cells,ITGB1,True
+3,Exhaustion of stem cells,MAPK14,True
+3,Exhaustion of stem cells,NOTCH1,True
+3,Exhaustion of stem cells,TP53,True
+3,Exhaustion of stem cells,YAP1,True
+3,Genomic instability,AKT3,True
+3,Genomic instability,ATR,True
+3,Genomic instability,BUB1B,True
+3,Genomic instability,CSNK1E,True
+3,Genomic instability,ERCC4,True
+3,Genomic instability,FOXO1,True
+3,Genomic instability,HSF1,True
+3,Genomic instability,MTOR,True
+3,Genomic instability,MYC,True
+3,Genomic instability,NUDT1,True
+3,Genomic instability,RPA1,True
+3,Genomic instability,SIRT1,True
+3,Genomic instability,SIRT4,True
+3,Genomic instability,SIRT6,True
+3,Genomic instability,STUB1,True
+3,Genomic instability,SUMO1,True
+3,Genomic instability,TELO2,True
+3,Genomic instability,TERT,True
+3,Genomic instability,TOPORS,True
+3,Genomic instability,TP53,True
+3,Genomic instability,VCP,True
+3,Genomic instability,XRCC6,True
+3,Genomic instability,YAP1,True
+3,Loss of proteostasis,ACE,True
+3,Loss of proteostasis,ACE2,True
+3,Loss of proteostasis,ADAMTS20,True
+3,Loss of proteostasis,AKT1,True
+3,Loss of proteostasis,CLU,True
+3,Loss of proteostasis,FXN,True
+3,Loss of proteostasis,GSK3A,True
+3,Loss of proteostasis,GSK3B,True
+3,Loss of proteostasis,HSPA9,True
+3,Loss of proteostasis,PAPPA,True
+3,Loss of proteostasis,PEX5,True
+3,Loss of proteostasis,PLAU,True
+3,Loss of proteostasis,SIRT1,True
+3,Loss of proteostasis,SIRT2,True
+3,Loss of proteostasis,SQSTM1,True
+3,Loss of proteostasis,STUB1,True
+3,Loss of proteostasis,TGFB1,True
+3,Loss of proteostasis,TOPORS,True
+3,Loss of proteostasis,VCP,True
+3,Loss of proteostasis,VHL,True
+3,Mitochondrial dysfunction,AKT1,True
+3,Mitochondrial dysfunction,AKT3,True
+3,Mitochondrial dysfunction,ATG5,True
+3,Mitochondrial dysfunction,BCL2L2,True
+3,Mitochondrial dysfunction,BECN1,True
+3,Mitochondrial dysfunction,CAT,True
+3,Mitochondrial dysfunction,CISD2,True
+3,Mitochondrial dysfunction,CLU,True
+3,Mitochondrial dysfunction,COQ7,True
+3,Mitochondrial dysfunction,CYB5R3,True
+3,Mitochondrial dysfunction,DHFR,True
+3,Mitochondrial dysfunction,FOXO3,True
+3,Mitochondrial dysfunction,FXN,True
+3,Mitochondrial dysfunction,G6PD,True
+3,Mitochondrial dysfunction,GCLC,True
+3,Mitochondrial dysfunction,GCLM,True
+3,Mitochondrial dysfunction,GPX4,True
+3,Mitochondrial dysfunction,GSK3A,True
+3,Mitochondrial dysfunction,GSK3B,True
+3,Mitochondrial dysfunction,GSR,True
+3,Mitochondrial dysfunction,GSTP1,True
+3,Mitochondrial dysfunction,HSPA9,True
+3,Mitochondrial dysfunction,MAPK8,True
+3,Mitochondrial dysfunction,MRPS5,True
+3,Mitochondrial dysfunction,MSRA,True
+3,Mitochondrial dysfunction,PEX5,True
+3,Mitochondrial dysfunction,PPARGC1A,True
+3,Mitochondrial dysfunction,PRDX1,True
+3,Mitochondrial dysfunction,SDHC,True
+3,Mitochondrial dysfunction,SIRT4,True
+3,Mitochondrial dysfunction,SOD1,True
+3,Mitochondrial dysfunction,SOD2,True
+3,Mitochondrial dysfunction,SQSTM1,True
+3,Mitochondrial dysfunction,SURF1,True
+3,Mitochondrial dysfunction,TERT,True
+3,Mitochondrial dysfunction,TP53,True
+3,Mitochondrial dysfunction,TXN,True
+3,Telomere attrition,ATR,True
+3,Telomere attrition,ERCC4,True
+3,Telomere attrition,RPA1,True
+3,Telomere attrition,TELO2,True
+3,Telomere attrition,TERT,True
+3,Telomere attrition,XRCC6,True
+4,Altered intercellular communication,ADRA1A,True
+4,Altered intercellular communication,AGER,True
+4,Altered intercellular communication,AGTR1,True
+4,Altered intercellular communication,AKT1,True
+4,Altered intercellular communication,ALB,True
+4,Altered intercellular communication,ANK2,True
+4,Altered intercellular communication,APOE,True
+4,Altered intercellular communication,ATG5,True
+4,Altered intercellular communication,BECN1,True
+4,Altered intercellular communication,C3,True
+4,Altered intercellular communication,CCL5,True
+4,Altered intercellular communication,CDKN1A,True
+4,Altered intercellular communication,CDKN2B,True
+4,Altered intercellular communication,CEBPB,True
+4,Altered intercellular communication,CHRNA7,True
+4,Altered intercellular communication,COL1A1,True
+4,Altered intercellular communication,CTF1,True
+4,Altered intercellular communication,CYBB,True
+4,Altered intercellular communication,EZH2,True
+4,Altered intercellular communication,FADS1,True
+4,Altered intercellular communication,FGF21,True
+4,Altered intercellular communication,FOXO1,True
+4,Altered intercellular communication,FOXO3,True
+4,Altered intercellular communication,GDF15,True
+4,Altered intercellular communication,GHRH,True
+4,Altered intercellular communication,HDAC4,True
+4,Altered intercellular communication,HLA-DRB1,True
+4,Altered intercellular communication,HP,True
+4,Altered intercellular communication,IGF1R,True
+4,Altered intercellular communication,IKBKB,True
+4,Altered intercellular communication,IL15,True
+4,Altered intercellular communication,IL6,True
+4,Altered intercellular communication,INS,True
+4,Altered intercellular communication,ITGB1,True
+4,Altered intercellular communication,KL,True
+4,Altered intercellular communication,MAP3K5,True
+4,Altered intercellular communication,MAPK8,True
+4,Altered intercellular communication,MIF,True
+4,Altered intercellular communication,MTOR,True
+4,Altered intercellular communication,NFE2L2,True
+4,Altered intercellular communication,NFKB1,True
+4,Altered intercellular communication,NFKBIA,True
+4,Altered intercellular communication,NLRP3,True
+4,Altered intercellular communication,NOTCH1,True
+4,Altered intercellular communication,NOTCH2,True
+4,Altered intercellular communication,NR3C1,True
+4,Altered intercellular communication,NUDT1,True
+4,Altered intercellular communication,PCK1,True
+4,Altered intercellular communication,PIK3CD,True
+4,Altered intercellular communication,PPARA,True
+4,Altered intercellular communication,PPM1D,True
+4,Altered intercellular communication,PTEN,True
+4,Altered intercellular communication,PTGS2,True
+4,Altered intercellular communication,RELA,True
+4,Altered intercellular communication,RICTOR,True
+4,Altered intercellular communication,SIRT1,True
+4,Altered intercellular communication,TGFB1,True
+4,Altered intercellular communication,TNF,True
+4,Altered intercellular communication,TP53,True
+4,Altered intercellular communication,TP63,True
+4,Altered intercellular communication,TRPV1,True
+4,Altered intercellular communication,UCP2,True
+4,Altered intercellular communication,WRN,True
+4,Cell senescence,AKT3,True
+4,Cell senescence,ATM,True
+4,Cell senescence,ATR,True
+4,Cell senescence,CDKN1A,True
+4,Cell senescence,CDKN2B,True
+4,Cell senescence,EEF1E1,True
+4,Cell senescence,ERCC1,True
+4,Cell senescence,HRAS,True
+4,Cell senescence,IGF1R,True
+4,Cell senescence,LMNA,True
+4,Cell senescence,MAP3K5,True
+4,Cell senescence,MAPK10,True
+4,Cell senescence,MAPK14,True
+4,Cell senescence,MAPK8,True
+4,Cell senescence,MAPK9,True
+4,Cell senescence,MIF,True
+4,Cell senescence,PAWR,True
+4,Cell senescence,PML,True
+4,Cell senescence,PRKCD,True
+4,Cell senescence,PTEN,True
+4,Cell senescence,SERPINE1,True
+4,Cell senescence,SIRT1,True
+4,Cell senescence,SIRT6,True
+4,Cell senescence,TERT,True
+4,Cell senescence,TP53,True
+4,Cell senescence,TP63,True
+4,Cell senescence,WRN,True
+4,Cell senescence,ZMPSTE24,True
+4,Changes in the extracellular matrix structure,ADIPOQ,True
+4,Changes in the extracellular matrix structure,COL1A1,True
+4,Changes in the extracellular matrix structure,COL1A2,True
+4,Changes in the extracellular matrix structure,COL2A1,True
+4,Changes in the extracellular matrix structure,COL3A1,True
+4,Changes in the extracellular matrix structure,EFEMP1,True
+4,Changes in the extracellular matrix structure,ELN,True
+4,Changes in the extracellular matrix structure,MMP9,True
+4,Changes in the extracellular matrix structure,TGFB1,True
+4,Deregulated nutrient sensing,ADIPOQ,True
+4,Deregulated nutrient sensing,AKT1,True
+4,Deregulated nutrient sensing,AKT2,True
+4,Deregulated nutrient sensing,AKT3,True
+4,Deregulated nutrient sensing,ATM,True
+4,Deregulated nutrient sensing,EIF4EBP1,True
+4,Deregulated nutrient sensing,FOXO1,True
+4,Deregulated nutrient sensing,FOXO4,True
+4,Deregulated nutrient sensing,GH1,True
+4,Deregulated nutrient sensing,GHR,True
+4,Deregulated nutrient sensing,GHRH,True
+4,Deregulated nutrient sensing,GHRHR,True
+4,Deregulated nutrient sensing,GSK3A,True
+4,Deregulated nutrient sensing,GSK3B,True
+4,Deregulated nutrient sensing,HIF1A,True
+4,Deregulated nutrient sensing,HRAS,True
+4,Deregulated nutrient sensing,IGF1,True
+4,Deregulated nutrient sensing,IGF1R,True
+4,Deregulated nutrient sensing,IGF2,True
+4,Deregulated nutrient sensing,IGFBP2,True
+4,Deregulated nutrient sensing,IGFBP3,True
+4,Deregulated nutrient sensing,INS,True
+4,Deregulated nutrient sensing,INSR,True
+4,Deregulated nutrient sensing,IRS1,True
+4,Deregulated nutrient sensing,IRS2,True
+4,Deregulated nutrient sensing,ITGB3,True
+4,Deregulated nutrient sensing,KL,True
+4,Deregulated nutrient sensing,MTOR,True
+4,Deregulated nutrient sensing,PIK3CA,True
+4,Deregulated nutrient sensing,PRKAR2B,True
+4,Deregulated nutrient sensing,PTPN1,True
+4,Deregulated nutrient sensing,RICTOR,True
+4,Deregulated nutrient sensing,RPS6KB1,True
+4,Deregulated nutrient sensing,SHC1,True
+4,Deregulated nutrient sensing,SIRT1,True
+4,Deregulated nutrient sensing,SOCS2,True
+4,Deregulated nutrient sensing,TELO2,True
+4,Deregulated nutrient sensing,ZMPSTE24,True
+4,Disabled macroautophagy,ATG5,True
+4,Disabled macroautophagy,BECN1,True
+4,Disabled macroautophagy,CISD2,True
+4,Disabled macroautophagy,FOXO1,True
+4,Disabled macroautophagy,PIK3CB,True
+4,Disabled macroautophagy,SIRT2,True
+4,Disabled macroautophagy,SQSTM1,True
+4,Disabled macroautophagy,TP53,True
+4,Disabled macroautophagy,VCP,True
+4,Epigenetic alterations,AKT1,True
+4,Epigenetic alterations,ATM,True
+4,Epigenetic alterations,BRCA1,True
+4,Epigenetic alterations,CAV1,True
+4,Epigenetic alterations,CEBPB,True
+4,Epigenetic alterations,CREB1,True
+4,Epigenetic alterations,CREBBP,True
+4,Epigenetic alterations,E2F1,True
+4,Epigenetic alterations,EGFR,True
+4,Epigenetic alterations,EGR1,True
+4,Epigenetic alterations,EIF5A,True
+4,Epigenetic alterations,ERCC2,True
+4,Epigenetic alterations,ESR1,True
+4,Epigenetic alterations,EZH2,True
+4,Epigenetic alterations,FOXM1,True
+4,Epigenetic alterations,FOXO1,True
+4,Epigenetic alterations,FOXO3,True
+4,Epigenetic alterations,FOXO4,True
+4,Epigenetic alterations,FST,True
+4,Epigenetic alterations,GLO1,True
+4,Epigenetic alterations,GSK3A,True
+4,Epigenetic alterations,HBP1,True
+4,Epigenetic alterations,HDAC1,True
+4,Epigenetic alterations,HDAC2,True
+4,Epigenetic alterations,HDAC4,True
+4,Epigenetic alterations,HIF1A,True
+4,Epigenetic alterations,HRAS,True
+4,Epigenetic alterations,HSF1,True
+4,Epigenetic alterations,IGF1,True
+4,Epigenetic alterations,IGF2,True
+4,Epigenetic alterations,IKBKB,True
+4,Epigenetic alterations,IL6,True
+4,Epigenetic alterations,JAK2,True
+4,Epigenetic alterations,JUND,True
+4,Epigenetic alterations,LMNA,True
+4,Epigenetic alterations,LMNB1,True
+4,Epigenetic alterations,MAPK14,True
+4,Epigenetic alterations,MTHFR,True
+4,Epigenetic alterations,MXD1,True
+4,Epigenetic alterations,MYC,True
+4,Epigenetic alterations,NFE2L1,True
+4,Epigenetic alterations,NFE2L2,True
+4,Epigenetic alterations,NFKB1,True
+4,Epigenetic alterations,NFKBIA,True
+4,Epigenetic alterations,NLRP3,True
+4,Epigenetic alterations,NOTCH1,True
+4,Epigenetic alterations,NOTCH2,True
+4,Epigenetic alterations,NOTCH3,True
+4,Epigenetic alterations,NR3C1,True
+4,Epigenetic alterations,NRIP1,True
+4,Epigenetic alterations,PARP1,True
+4,Epigenetic alterations,PAWR,True
+4,Epigenetic alterations,PER2,True
+4,Epigenetic alterations,PIK3CA,True
+4,Epigenetic alterations,POU1F1,True
+4,Epigenetic alterations,PPARA,True
+4,Epigenetic alterations,PPARG,True
+4,Epigenetic alterations,PPARGC1A,True
+4,Epigenetic alterations,PPM1D,True
+4,Epigenetic alterations,PRKCB,True
+4,Epigenetic alterations,PRKDC,True
+4,Epigenetic alterations,PROP1,True
+4,Epigenetic alterations,RB1,True
+4,Epigenetic alterations,RELA,True
+4,Epigenetic alterations,SIRT1,True
+4,Epigenetic alterations,SIRT2,True
+4,Epigenetic alterations,SIRT3,True
+4,Epigenetic alterations,SIRT6,True
+4,Epigenetic alterations,SIRT7,True
+4,Epigenetic alterations,SNAI1,True
+4,Epigenetic alterations,SNAI2,True
+4,Epigenetic alterations,SOD2,True
+4,Epigenetic alterations,SQSTM1,True
+4,Epigenetic alterations,STAT5B,True
+4,Epigenetic alterations,SUB1,True
+4,Epigenetic alterations,TCF3,True
+4,Epigenetic alterations,TGFB1,True
+4,Epigenetic alterations,TGM2,True
+4,Epigenetic alterations,TNF,True
+4,Epigenetic alterations,TOPORS,True
+4,Epigenetic alterations,TP53,True
+4,Epigenetic alterations,TP53BP1,True
+4,Epigenetic alterations,TP63,True
+4,Epigenetic alterations,TP73,True
+4,Epigenetic alterations,TRPV1,True
+4,Epigenetic alterations,TXN,True
+4,Epigenetic alterations,UCP1,True
+4,Epigenetic alterations,VEGFA,True
+4,Epigenetic alterations,VHL,True
+4,Epigenetic alterations,XRCC6,True
+4,Epigenetic alterations,YAP1,True
+4,Epigenetic alterations,YWHAZ,True
+4,Epigenetic alterations,ZMPSTE24,True
+4,Exhaustion of stem cells,ACE,True
+4,Exhaustion of stem cells,ERCC2,True
+4,Exhaustion of stem cells,ESR1,True
+4,Exhaustion of stem cells,EZH2,True
+4,Exhaustion of stem cells,FOXO1,True
+4,Exhaustion of stem cells,FOXO3,True
+4,Exhaustion of stem cells,FOXO4,True
+4,Exhaustion of stem cells,ITGB1,True
+4,Exhaustion of stem cells,MAPK14,True
+4,Exhaustion of stem cells,NOTCH1,True
+4,Exhaustion of stem cells,SH2B3,True
+4,Exhaustion of stem cells,TP53,True
+4,Exhaustion of stem cells,TP63,True
+4,Exhaustion of stem cells,YAP1,True
+4,Genomic instability,AKT3,True
+4,Genomic instability,ATM,True
+4,Genomic instability,ATR,True
+4,Genomic instability,BLM,True
+4,Genomic instability,BRCA1,True
+4,Genomic instability,BUB1B,True
+4,Genomic instability,CDKN1A,True
+4,Genomic instability,CSNK1E,True
+4,Genomic instability,ERCC1,True
+4,Genomic instability,ERCC2,True
+4,Genomic instability,ERCC4,True
+4,Genomic instability,ERCC5,True
+4,Genomic instability,ERCC8,True
+4,Genomic instability,FEN1,True
+4,Genomic instability,FOXM1,True
+4,Genomic instability,FOXO1,True
+4,Genomic instability,HSF1,True
+4,Genomic instability,LMNA,True
+4,Genomic instability,LMNB1,True
+4,Genomic instability,MLH1,True
+4,Genomic instability,MSH2,True
+4,Genomic instability,MTOR,True
+4,Genomic instability,MYC,True
+4,Genomic instability,NBN,True
+4,Genomic instability,NUDT1,True
+4,Genomic instability,PARP1,True
+4,Genomic instability,PML,True
+4,Genomic instability,PRKCB,True
+4,Genomic instability,PRKDC,True
+4,Genomic instability,RAD23B,True
+4,Genomic instability,RAD50,True
+4,Genomic instability,RAD52,True
+4,Genomic instability,RPA1,True
+4,Genomic instability,SIRT1,True
+4,Genomic instability,SIRT4,True
+4,Genomic instability,SIRT6,True
+4,Genomic instability,SIRT7,True
+4,Genomic instability,STUB1,True
+4,Genomic instability,SUMO1,True
+4,Genomic instability,TELO2,True
+4,Genomic instability,TERF1,True
+4,Genomic instability,TERT,True
+4,Genomic instability,TOPORS,True
+4,Genomic instability,TP53,True
+4,Genomic instability,TP53BP1,True
+4,Genomic instability,TP73,True
+4,Genomic instability,VCP,True
+4,Genomic instability,WRN,True
+4,Genomic instability,XRCC6,True
+4,Genomic instability,YAP1,True
+4,Genomic instability,ZMPSTE24,True
+4,Loss of proteostasis,ACE,True
+4,Loss of proteostasis,ACE2,True
+4,Loss of proteostasis,ADAMTS20,True
+4,Loss of proteostasis,AKT1,True
+4,Loss of proteostasis,BRCA1,True
+4,Loss of proteostasis,CASP1,True
+4,Loss of proteostasis,CLU,True
+4,Loss of proteostasis,CSNK2A1,True
+4,Loss of proteostasis,ERCC8,True
+4,Loss of proteostasis,FXN,True
+4,Loss of proteostasis,GSK3A,True
+4,Loss of proteostasis,GSK3B,True
+4,Loss of proteostasis,HP,True
+4,Loss of proteostasis,HSPA9,True
+4,Loss of proteostasis,MMP9,True
+4,Loss of proteostasis,NFE2L2,True
+4,Loss of proteostasis,PAPPA,True
+4,Loss of proteostasis,PARP1,True
+4,Loss of proteostasis,PEX5,True
+4,Loss of proteostasis,PLAU,True
+4,Loss of proteostasis,PML,True
+4,Loss of proteostasis,RAD23B,True
+4,Loss of proteostasis,SIRT1,True
+4,Loss of proteostasis,SIRT2,True
+4,Loss of proteostasis,SQSTM1,True
+4,Loss of proteostasis,STUB1,True
+4,Loss of proteostasis,TGFB1,True
+4,Loss of proteostasis,TGM2,True
+4,Loss of proteostasis,TOPORS,True
+4,Loss of proteostasis,TPP2,True
+4,Loss of proteostasis,VCP,True
+4,Loss of proteostasis,VHL,True
+4,Loss of proteostasis,ZMPSTE24,True
+4,Mitochondrial dysfunction,AKT1,True
+4,Mitochondrial dysfunction,AKT3,True
+4,Mitochondrial dysfunction,ATG5,True
+4,Mitochondrial dysfunction,BCL2L2,True
+4,Mitochondrial dysfunction,BECN1,True
+4,Mitochondrial dysfunction,CAT,True
+4,Mitochondrial dysfunction,CISD2,True
+4,Mitochondrial dysfunction,CLU,True
+4,Mitochondrial dysfunction,COQ7,True
+4,Mitochondrial dysfunction,CYB5R3,True
+4,Mitochondrial dysfunction,CYBB,True
+4,Mitochondrial dysfunction,CYC1,True
+4,Mitochondrial dysfunction,CYP1B1,True
+4,Mitochondrial dysfunction,DHFR,True
+4,Mitochondrial dysfunction,FADS1,True
+4,Mitochondrial dysfunction,FOXO3,True
+4,Mitochondrial dysfunction,FXN,True
+4,Mitochondrial dysfunction,G6PD,True
+4,Mitochondrial dysfunction,GCLC,True
+4,Mitochondrial dysfunction,GCLM,True
+4,Mitochondrial dysfunction,GLRX,True
+4,Mitochondrial dysfunction,GPX1,True
+4,Mitochondrial dysfunction,GPX4,True
+4,Mitochondrial dysfunction,GSK3A,True
+4,Mitochondrial dysfunction,GSK3B,True
+4,Mitochondrial dysfunction,GSR,True
+4,Mitochondrial dysfunction,GSTP1,True
+4,Mitochondrial dysfunction,HPGD,True
+4,Mitochondrial dysfunction,HSPA9,True
+4,Mitochondrial dysfunction,MAPK8,True
+4,Mitochondrial dysfunction,ME3,True
+4,Mitochondrial dysfunction,MRPS5,True
+4,Mitochondrial dysfunction,MSRA,True
+4,Mitochondrial dysfunction,MTHFD1,True
+4,Mitochondrial dysfunction,MTHFR,True
+4,Mitochondrial dysfunction,NFE2L2,True
+4,Mitochondrial dysfunction,NOS3,True
+4,Mitochondrial dysfunction,PARP1,True
+4,Mitochondrial dysfunction,PDHB,True
+4,Mitochondrial dysfunction,PEX5,True
+4,Mitochondrial dysfunction,PPARGC1A,True
+4,Mitochondrial dysfunction,PRDX1,True
+4,Mitochondrial dysfunction,PTGS2,True
+4,Mitochondrial dysfunction,SDHC,True
+4,Mitochondrial dysfunction,SIRT4,True
+4,Mitochondrial dysfunction,SIRT5,True
+4,Mitochondrial dysfunction,SOD1,True
+4,Mitochondrial dysfunction,SOD2,True
+4,Mitochondrial dysfunction,SOD3,True
+4,Mitochondrial dysfunction,SQSTM1,True
+4,Mitochondrial dysfunction,SURF1,True
+4,Mitochondrial dysfunction,TERT,True
+4,Mitochondrial dysfunction,TP53,True
+4,Mitochondrial dysfunction,TXN,True
+4,Telomere attrition,ATM,True
+4,Telomere attrition,ATR,True
+4,Telomere attrition,BLM,True
+4,Telomere attrition,ERCC1,True
+4,Telomere attrition,ERCC4,True
+4,Telomere attrition,FEN1,True
+4,Telomere attrition,NBN,True
+4,Telomere attrition,PARP1,True
+4,Telomere attrition,PRKDC,True
+4,Telomere attrition,RAD50,True
+4,Telomere attrition,RPA1,True
+4,Telomere attrition,TELO2,True
+4,Telomere attrition,TERF1,True
+4,Telomere attrition,TERT,True
+4,Telomere attrition,WRN,True
+4,Telomere attrition,XRCC6,True
+5,Altered intercellular communication,A2M,True
+5,Altered intercellular communication,ACKR2,True
+5,Altered intercellular communication,ADAM10,True
+5,Altered intercellular communication,ADAM8,True
+5,Altered intercellular communication,ADCY1,True
+5,Altered intercellular communication,ADGRE5,True
+5,Altered intercellular communication,ADRA1A,True
+5,Altered intercellular communication,ADRA1B,True
+5,Altered intercellular communication,AGER,True
+5,Altered intercellular communication,AGT,True
+5,Altered intercellular communication,AGTR1,True
+5,Altered intercellular communication,AIF1,True
+5,Altered intercellular communication,AIFM1,True
+5,Altered intercellular communication,AKAP9,True
+5,Altered intercellular communication,AKT1,True
+5,Altered intercellular communication,ALB,True
+5,Altered intercellular communication,ALOX5AP,True
+5,Altered intercellular communication,ANK2,True
+5,Altered intercellular communication,ANXA1,True
+5,Altered intercellular communication,APOE,True
+5,Altered intercellular communication,AR,True
+5,Altered intercellular communication,ARHGAP35,True
+5,Altered intercellular communication,ASIC2,True
+5,Altered intercellular communication,ATF2,True
+5,Altered intercellular communication,ATG5,True
+5,Altered intercellular communication,B4GALT1,True
+5,Altered intercellular communication,BCL2,True
+5,Altered intercellular communication,BCL3,True
+5,Altered intercellular communication,BCL6,True
+5,Altered intercellular communication,BECN1,True
+5,Altered intercellular communication,BIRC2,True
+5,Altered intercellular communication,C1QA,True
+5,Altered intercellular communication,C3,True
+5,Altered intercellular communication,C3AR1,True
+5,Altered intercellular communication,C4A,True
+5,Altered intercellular communication,C5,True
+5,Altered intercellular communication,C5AR1,True
+5,Altered intercellular communication,CACNA1A,True
+5,Altered intercellular communication,CACNA1C,True
+5,Altered intercellular communication,CACNB1,True
+5,Altered intercellular communication,CACNB2,True
+5,Altered intercellular communication,CAMK4,True
+5,Altered intercellular communication,CBS,True
+5,Altered intercellular communication,CCL5,True
+5,Altered intercellular communication,CCN4,True
+5,Altered intercellular communication,CCN5,True
+5,Altered intercellular communication,CCR1,True
+5,Altered intercellular communication,CCR7,True
+5,Altered intercellular communication,CD14,True
+5,Altered intercellular communication,CD163,True
+5,Altered intercellular communication,CD44,True
+5,Altered intercellular communication,CD96,True
+5,Altered intercellular communication,CDKN1A,True
+5,Altered intercellular communication,CDKN2B,True
+5,Altered intercellular communication,CDO1,True
+5,Altered intercellular communication,CEBPB,True
+5,Altered intercellular communication,CEP89,True
+5,Altered intercellular communication,CERS6,True
+5,Altered intercellular communication,CHRNA1,True
+5,Altered intercellular communication,CHRNA3,True
+5,Altered intercellular communication,CHRNA4,True
+5,Altered intercellular communication,CHRNA5,True
+5,Altered intercellular communication,CHRNA7,True
+5,Altered intercellular communication,CHST2,True
+5,Altered intercellular communication,CNR1,True
+5,Altered intercellular communication,COL1A1,True
+5,Altered intercellular communication,COMT,True
+5,Altered intercellular communication,CRH,True
+5,Altered intercellular communication,CRP,True
+5,Altered intercellular communication,CTF1,True
+5,Altered intercellular communication,CTNNB1,True
+5,Altered intercellular communication,CX3CL1,True
+5,Altered intercellular communication,CX3CR1,True
+5,Altered intercellular communication,CXCL1,True
+5,Altered intercellular communication,CXCL10,True
+5,Altered intercellular communication,CXCL14,True
+5,Altered intercellular communication,CXCL2,True
+5,Altered intercellular communication,CXCL5,True
+5,Altered intercellular communication,CXCL8,True
+5,Altered intercellular communication,CXCL9,True
+5,Altered intercellular communication,CXCR3,True
+5,Altered intercellular communication,CYBB,True
+5,Altered intercellular communication,DBN1,True
+5,Altered intercellular communication,DHX9,True
+5,Altered intercellular communication,DLG1,True
+5,Altered intercellular communication,DRD2,True
+5,Altered intercellular communication,DRD4,True
+5,Altered intercellular communication,DSC2,True
+5,Altered intercellular communication,EGR3,True
+5,Altered intercellular communication,ENPP5,True
+5,Altered intercellular communication,ESR2,True
+5,Altered intercellular communication,EZH2,True
+5,Altered intercellular communication,FADS1,True
+5,Altered intercellular communication,FAM107A,True
+5,Altered intercellular communication,FAS,True
+5,Altered intercellular communication,FBXO22,True
+5,Altered intercellular communication,FCGR1A,True
+5,Altered intercellular communication,FES,True
+5,Altered intercellular communication,FGF12,True
+5,Altered intercellular communication,FGF13,True
+5,Altered intercellular communication,FGF2,True
+5,Altered intercellular communication,FGF21,True
+5,Altered intercellular communication,FGF23,True
+5,Altered intercellular communication,FGFR2,True
+5,Altered intercellular communication,FGFR3,True
+5,Altered intercellular communication,FJX1,True
+5,Altered intercellular communication,FN1,True
+5,Altered intercellular communication,FOLR1,True
+5,Altered intercellular communication,FOLR2,True
+5,Altered intercellular communication,FOS,True
+5,Altered intercellular communication,FOXO1,True
+5,Altered intercellular communication,FOXO3,True
+5,Altered intercellular communication,FYN,True
+5,Altered intercellular communication,GABRB3,True
+5,Altered intercellular communication,GABRD,True
+5,Altered intercellular communication,GAD1,True
+5,Altered intercellular communication,GAL3ST4,True
+5,Altered intercellular communication,GCN1,True
+5,Altered intercellular communication,GDF15,True
+5,Altered intercellular communication,GHRH,True
+5,Altered intercellular communication,GIPC1,True
+5,Altered intercellular communication,GJA1,True
+5,Altered intercellular communication,GLRX2,True
+5,Altered intercellular communication,GRAP2,True
+5,Altered intercellular communication,GRIA1,True
+5,Altered intercellular communication,GRIK2,True
+5,Altered intercellular communication,GRIN2A,True
+5,Altered intercellular communication,HCRTR2,True
+5,Altered intercellular communication,HDAC4,True
+5,Altered intercellular communication,HDAC5,True
+5,Altered intercellular communication,HDAC9,True
+5,Altered intercellular communication,HILPDA,True
+5,Altered intercellular communication,HLA-DRB1,True
+5,Altered intercellular communication,HMGB1,True
+5,Altered intercellular communication,HMGB2,True
+5,Altered intercellular communication,HNRNPA1,True
+5,Altered intercellular communication,HNRNPL,True
+5,Altered intercellular communication,HP,True
+5,Altered intercellular communication,HSPA8,True
+5,Altered intercellular communication,HTR1B,True
+5,Altered intercellular communication,HTR2A,True
+5,Altered intercellular communication,HTR3B,True
+5,Altered intercellular communication,IFI16,True
+5,Altered intercellular communication,IFNG,True
+5,Altered intercellular communication,IGF1R,True
+5,Altered intercellular communication,IGFBP4,True
+5,Altered intercellular communication,IKBKB,True
+5,Altered intercellular communication,IL15,True
+5,Altered intercellular communication,IL17RC,True
+5,Altered intercellular communication,IL18,True
+5,Altered intercellular communication,IL1B,True
+5,Altered intercellular communication,IL1RN,True
+5,Altered intercellular communication,IL2,True
+5,Altered intercellular communication,IL6,True
+5,Altered intercellular communication,IL7,True
+5,Altered intercellular communication,INHBB,True
+5,Altered intercellular communication,INS,True
+5,Altered intercellular communication,ITCH,True
+5,Altered intercellular communication,ITGB1,True
+5,Altered intercellular communication,ITGB2,True
+5,Altered intercellular communication,KCNK3,True
+5,Altered intercellular communication,KDM6B,True
+5,Altered intercellular communication,KIF1B,True
+5,Altered intercellular communication,KL,True
+5,Altered intercellular communication,KLF5,True
+5,Altered intercellular communication,KRAS,True
+5,Altered intercellular communication,LAMP2,True
+5,Altered intercellular communication,LEP,True
+5,Altered intercellular communication,LNPEP,True
+5,Altered intercellular communication,LRP8,True
+5,Altered intercellular communication,MAP3K5,True
+5,Altered intercellular communication,MAP3K7,True
+5,Altered intercellular communication,MAPK1,True
+5,Altered intercellular communication,MAPK3,True
+5,Altered intercellular communication,MAPK8,True
+5,Altered intercellular communication,MAPKAP1,True
+5,Altered intercellular communication,MAPT,True
+5,Altered intercellular communication,MAX,True
+5,Altered intercellular communication,MBP,True
+5,Altered intercellular communication,MFHAS1,True
+5,Altered intercellular communication,MIF,True
+5,Altered intercellular communication,MMP25,True
+5,Altered intercellular communication,MTOR,True
+5,Altered intercellular communication,MYD88,True
+5,Altered intercellular communication,NAMPT,True
+5,Altered intercellular communication,NAPA,True
+5,Altered intercellular communication,NAPB,True
+5,Altered intercellular communication,NDST1,True
+5,Altered intercellular communication,NF1,True
+5,Altered intercellular communication,NFATC3,True
+5,Altered intercellular communication,NFE2L2,True
+5,Altered intercellular communication,NFKB1,True
+5,Altered intercellular communication,NFKBIA,True
+5,Altered intercellular communication,NFX1,True
+5,Altered intercellular communication,NLRP1,True
+5,Altered intercellular communication,NLRP3,True
+5,Altered intercellular communication,NMB,True
+5,Altered intercellular communication,NOS1,True
+5,Altered intercellular communication,NOTCH1,True
+5,Altered intercellular communication,NOTCH2,True
+5,Altered intercellular communication,NOX4,True
+5,Altered intercellular communication,NR3C1,True
+5,Altered intercellular communication,NR4A2,True
+5,Altered intercellular communication,NRG1,True
+5,Altered intercellular communication,NSG1,True
+5,Altered intercellular communication,NUDT1,True
+5,Altered intercellular communication,OGG1,True
+5,Altered intercellular communication,PAFAH1B1,True
+5,Altered intercellular communication,PANX1,True
+5,Altered intercellular communication,PANX2,True
+5,Altered intercellular communication,PARK7,True
+5,Altered intercellular communication,PBXIP1,True
+5,Altered intercellular communication,PCK1,True
+5,Altered intercellular communication,PCSK9,True
+5,Altered intercellular communication,PDGFB,True
+5,Altered intercellular communication,PENK,True
+5,Altered intercellular communication,PIK3CD,True
+5,Altered intercellular communication,PLA2G4B,True
+5,Altered intercellular communication,PLCL1,True
+5,Altered intercellular communication,PLCL2,True
+5,Altered intercellular communication,PLD3,True
+5,Altered intercellular communication,PLIN3,True
+5,Altered intercellular communication,PLP1,True
+5,Altered intercellular communication,PMAIP1,True
+5,Altered intercellular communication,PMCH,True
+5,Altered intercellular communication,PMP22,True
+5,Altered intercellular communication,POLB,True
+5,Altered intercellular communication,PPARA,True
+5,Altered intercellular communication,PPM1D,True
+5,Altered intercellular communication,PRKAG1,True
+5,Altered intercellular communication,PRKCG,True
+5,Altered intercellular communication,PRKCQ,True
+5,Altered intercellular communication,PRKCZ,True
+5,Altered intercellular communication,PRR5,True
+5,Altered intercellular communication,PTEN,True
+5,Altered intercellular communication,PTGDR,True
+5,Altered intercellular communication,PTGER2,True
+5,Altered intercellular communication,PTGS2,True
+5,Altered intercellular communication,RAB3A,True
+5,Altered intercellular communication,RALB,True
+5,Altered intercellular communication,RBPJ,True
+5,Altered intercellular communication,REL,True
+5,Altered intercellular communication,RELA,True
+5,Altered intercellular communication,RICTOR,True
+5,Altered intercellular communication,RPS6KA3,True
+5,Altered intercellular communication,RPS6KA5,True
+5,Altered intercellular communication,RPTOR,True
+5,Altered intercellular communication,RRAGD,True
+5,Altered intercellular communication,S100A12,True
+5,Altered intercellular communication,S100A8,True
+5,Altered intercellular communication,S100A9,True
+5,Altered intercellular communication,SCN2B,True
+5,Altered intercellular communication,SEMA3B,True
+5,Altered intercellular communication,SFRP1,True
+5,Altered intercellular communication,SFRP2,True
+5,Altered intercellular communication,SH2D1A,True
+5,Altered intercellular communication,SH3KBP1,True
+5,Altered intercellular communication,SIRT1,True
+5,Altered intercellular communication,SLC12A2,True
+5,Altered intercellular communication,SLC12A6,True
+5,Altered intercellular communication,SLC7A5,True
+5,Altered intercellular communication,SNCA,True
+5,Altered intercellular communication,SNCG,True
+5,Altered intercellular communication,SP1,True
+5,Altered intercellular communication,SPP1,True
+5,Altered intercellular communication,SST,True
+5,Altered intercellular communication,SSTR3,True
+5,Altered intercellular communication,STAT3,True
+5,Altered intercellular communication,STK24,True
+5,Altered intercellular communication,SYN2,True
+5,Altered intercellular communication,TBK1,True
+5,Altered intercellular communication,TBKBP1,True
+5,Altered intercellular communication,TBXA2R,True
+5,Altered intercellular communication,TCIRG1,True
+5,Altered intercellular communication,TGFB1,True
+5,Altered intercellular communication,TH,True
+5,Altered intercellular communication,THY1,True
+5,Altered intercellular communication,TICAM1,True
+5,Altered intercellular communication,TIRAP,True
+5,Altered intercellular communication,TLR1,True
+5,Altered intercellular communication,TLR10,True
+5,Altered intercellular communication,TLR2,True
+5,Altered intercellular communication,TLR4,True
+5,Altered intercellular communication,TLR5,True
+5,Altered intercellular communication,TLR7,True
+5,Altered intercellular communication,TLR8,True
+5,Altered intercellular communication,TNF,True
+5,Altered intercellular communication,TNFRSF4,True
+5,Altered intercellular communication,TNFSF8,True
+5,Altered intercellular communication,TNNI3K,True
+5,Altered intercellular communication,TNRC6A,True
+5,Altered intercellular communication,TOLLIP,True
+5,Altered intercellular communication,TP53,True
+5,Altered intercellular communication,TP63,True
+5,Altered intercellular communication,TPBG,True
+5,Altered intercellular communication,TRPV1,True
+5,Altered intercellular communication,UCHL1,True
+5,Altered intercellular communication,UCP2,True
+5,Altered intercellular communication,USF2,True
+5,Altered intercellular communication,USP14,True
+5,Altered intercellular communication,UTS2,True
+5,Altered intercellular communication,WNT1,True
+5,Altered intercellular communication,WNT2,True
+5,Altered intercellular communication,WNT2B,True
+5,Altered intercellular communication,WNT4,True
+5,Altered intercellular communication,WNT5A,True
+5,Altered intercellular communication,WNT6,True
+5,Altered intercellular communication,WNT9B,True
+5,Altered intercellular communication,WRN,True
+5,Altered intercellular communication,XBP1,True
+5,Cell senescence,AKT3,True
+5,Cell senescence,ATM,True
+5,Cell senescence,ATR,True
+5,Cell senescence,BCL6,True
+5,Cell senescence,BRCA2,True
+5,Cell senescence,CDK2,True
+5,Cell senescence,CDKN1A,True
+5,Cell senescence,CDKN2B,True
+5,Cell senescence,CITED2,True
+5,Cell senescence,EEF1E1,True
+5,Cell senescence,ERCC1,True
+5,Cell senescence,FZR1,True
+5,Cell senescence,HLA-G,True
+5,Cell senescence,HRAS,True
+5,Cell senescence,ID2,True
+5,Cell senescence,IGF1R,True
+5,Cell senescence,ING2,True
+5,Cell senescence,LMNA,True
+5,Cell senescence,MAP2K4,True
+5,Cell senescence,MAP3K5,True
+5,Cell senescence,MAPK10,True
+5,Cell senescence,MAPK14,True
+5,Cell senescence,MAPK8,True
+5,Cell senescence,MAPK9,True
+5,Cell senescence,MIF,True
+5,Cell senescence,NPM1,True
+5,Cell senescence,NUP62,True
+5,Cell senescence,PAWR,True
+5,Cell senescence,PML,True
+5,Cell senescence,PRKCD,True
+5,Cell senescence,PTEN,True
+5,Cell senescence,RSL1D1,True
+5,Cell senescence,SERPINE1,True
+5,Cell senescence,SIRT1,True
+5,Cell senescence,SIRT6,True
+5,Cell senescence,SMC5,True
+5,Cell senescence,TBX3,True
+5,Cell senescence,TERF2,True
+5,Cell senescence,TERT,True
+5,Cell senescence,TP53,True
+5,Cell senescence,TP63,True
+5,Cell senescence,VASH1,True
+5,Cell senescence,WNT1,True
+5,Cell senescence,WNT16,True
+5,Cell senescence,WRN,True
+5,Cell senescence,ZMIZ1,True
+5,Cell senescence,ZMPSTE24,True
+5,Changes in the extracellular matrix structure,ACAN,True
+5,Changes in the extracellular matrix structure,ADAM10,True
+5,Changes in the extracellular matrix structure,ADAM8,True
+5,Changes in the extracellular matrix structure,ADAMTS5,True
+5,Changes in the extracellular matrix structure,ADIPOQ,True
+5,Changes in the extracellular matrix structure,ATP7A,True
+5,Changes in the extracellular matrix structure,CAPG,True
+5,Changes in the extracellular matrix structure,COL1A1,True
+5,Changes in the extracellular matrix structure,COL1A2,True
+5,Changes in the extracellular matrix structure,COL2A1,True
+5,Changes in the extracellular matrix structure,COL3A1,True
+5,Changes in the extracellular matrix structure,COL4A1,True
+5,Changes in the extracellular matrix structure,COL4A2,True
+5,Changes in the extracellular matrix structure,COL4A3,True
+5,Changes in the extracellular matrix structure,COL4A4,True
+5,Changes in the extracellular matrix structure,COL4A5,True
+5,Changes in the extracellular matrix structure,COL4A6,True
+5,Changes in the extracellular matrix structure,EFEMP1,True
+5,Changes in the extracellular matrix structure,EFEMP2,True
+5,Changes in the extracellular matrix structure,ELN,True
+5,Changes in the extracellular matrix structure,FBLN1,True
+5,Changes in the extracellular matrix structure,FBLN5,True
+5,Changes in the extracellular matrix structure,FBN1,True
+5,Changes in the extracellular matrix structure,FBN2,True
+5,Changes in the extracellular matrix structure,FLOT1,True
+5,Changes in the extracellular matrix structure,FN1,True
+5,Changes in the extracellular matrix structure,FURIN,True
+5,Changes in the extracellular matrix structure,GSN,True
+5,Changes in the extracellular matrix structure,HPN,True
+5,Changes in the extracellular matrix structure,IMPG1,True
+5,Changes in the extracellular matrix structure,LAMA2,True
+5,Changes in the extracellular matrix structure,LAMA3,True
+5,Changes in the extracellular matrix structure,LAMA4,True
+5,Changes in the extracellular matrix structure,LAMA5,True
+5,Changes in the extracellular matrix structure,LAMB1,True
+5,Changes in the extracellular matrix structure,LAMB2,True
+5,Changes in the extracellular matrix structure,LAMB3,True
+5,Changes in the extracellular matrix structure,LAMC2,True
+5,Changes in the extracellular matrix structure,LOX,True
+5,Changes in the extracellular matrix structure,LTBP1,True
+5,Changes in the extracellular matrix structure,LTBP2,True
+5,Changes in the extracellular matrix structure,MGP,True
+5,Changes in the extracellular matrix structure,MMP1,True
+5,Changes in the extracellular matrix structure,MMP12,True
+5,Changes in the extracellular matrix structure,MMP13,True
+5,Changes in the extracellular matrix structure,MMP14,True
+5,Changes in the extracellular matrix structure,MMP2,True
+5,Changes in the extracellular matrix structure,MMP20,True
+5,Changes in the extracellular matrix structure,MMP3,True
+5,Changes in the extracellular matrix structure,MMP7,True
+5,Changes in the extracellular matrix structure,MMP9,True
+5,Changes in the extracellular matrix structure,OTOL1,True
+5,Changes in the extracellular matrix structure,PBXIP1,True
+5,Changes in the extracellular matrix structure,QSOX1,True
+5,Changes in the extracellular matrix structure,SPON1,True
+5,Changes in the extracellular matrix structure,TGFB1,True
+5,Changes in the extracellular matrix structure,VCAN,True
+5,Changes in the extracellular matrix structure,VWF,True
+5,Deregulated nutrient sensing,ADIPOQ,True
+5,Deregulated nutrient sensing,ADRB2,True
+5,Deregulated nutrient sensing,AKAP13,True
+5,Deregulated nutrient sensing,AKT1,True
+5,Deregulated nutrient sensing,AKT1S1,True
+5,Deregulated nutrient sensing,AKT2,True
+5,Deregulated nutrient sensing,AKT3,True
+5,Deregulated nutrient sensing,AP3S1,True
+5,Deregulated nutrient sensing,APC,True
+5,Deregulated nutrient sensing,AR,True
+5,Deregulated nutrient sensing,ATM,True
+5,Deregulated nutrient sensing,BMP5,True
+5,Deregulated nutrient sensing,CAMKK2,True
+5,Deregulated nutrient sensing,CAV2,True
+5,Deregulated nutrient sensing,CRIM1,True
+5,Deregulated nutrient sensing,DDIT4,True
+5,Deregulated nutrient sensing,EIF4EBP1,True
+5,Deregulated nutrient sensing,FOXO1,True
+5,Deregulated nutrient sensing,FOXO4,True
+5,Deregulated nutrient sensing,GDF1,True
+5,Deregulated nutrient sensing,GH1,True
+5,Deregulated nutrient sensing,GHR,True
+5,Deregulated nutrient sensing,GHRH,True
+5,Deregulated nutrient sensing,GHRHR,True
+5,Deregulated nutrient sensing,GHSR,True
+5,Deregulated nutrient sensing,GNA12,True
+5,Deregulated nutrient sensing,GPR137B,True
+5,Deregulated nutrient sensing,GSK3A,True
+5,Deregulated nutrient sensing,GSK3B,True
+5,Deregulated nutrient sensing,HDAC3,True
+5,Deregulated nutrient sensing,HIF1A,True
+5,Deregulated nutrient sensing,HRAS,True
+5,Deregulated nutrient sensing,IDE,True
+5,Deregulated nutrient sensing,IGF1,True
+5,Deregulated nutrient sensing,IGF1R,True
+5,Deregulated nutrient sensing,IGF2,True
+5,Deregulated nutrient sensing,IGF2R,True
+5,Deregulated nutrient sensing,IGFBP2,True
+5,Deregulated nutrient sensing,IGFBP3,True
+5,Deregulated nutrient sensing,IGFBP4,True
+5,Deregulated nutrient sensing,IGFBP5,True
+5,Deregulated nutrient sensing,IGFBP6,True
+5,Deregulated nutrient sensing,INS,True
+5,Deregulated nutrient sensing,INSR,True
+5,Deregulated nutrient sensing,IRS1,True
+5,Deregulated nutrient sensing,IRS2,True
+5,Deregulated nutrient sensing,ITGA6,True
+5,Deregulated nutrient sensing,ITGAV,True
+5,Deregulated nutrient sensing,ITGB3,True
+5,Deregulated nutrient sensing,KAZALD1,True
+5,Deregulated nutrient sensing,KL,True
+5,Deregulated nutrient sensing,LAMTOR2,True
+5,Deregulated nutrient sensing,LAMTOR5,True
+5,Deregulated nutrient sensing,LEP,True
+5,Deregulated nutrient sensing,LRP2,True
+5,Deregulated nutrient sensing,MAPK1,True
+5,Deregulated nutrient sensing,MAPK3,True
+5,Deregulated nutrient sensing,MAPKAP1,True
+5,Deregulated nutrient sensing,MTOR,True
+5,Deregulated nutrient sensing,NAMPT,True
+5,Deregulated nutrient sensing,NDEL1,True
+5,Deregulated nutrient sensing,NKX3-1,True
+5,Deregulated nutrient sensing,NPC1,True
+5,Deregulated nutrient sensing,PIK3C2A,True
+5,Deregulated nutrient sensing,PIK3CA,True
+5,Deregulated nutrient sensing,PIK3R1,True
+5,Deregulated nutrient sensing,PKHD1,True
+5,Deregulated nutrient sensing,PLCB1,True
+5,Deregulated nutrient sensing,PRKACB,True
+5,Deregulated nutrient sensing,PRKAG1,True
+5,Deregulated nutrient sensing,PRKAR1A,True
+5,Deregulated nutrient sensing,PRKAR2A,True
+5,Deregulated nutrient sensing,PRKAR2B,True
+5,Deregulated nutrient sensing,PRR5,True
+5,Deregulated nutrient sensing,PRR5L,True
+5,Deregulated nutrient sensing,PTPN1,True
+5,Deregulated nutrient sensing,RELN,True
+5,Deregulated nutrient sensing,RICTOR,True
+5,Deregulated nutrient sensing,RPS6KB1,True
+5,Deregulated nutrient sensing,RPTOR,True
+5,Deregulated nutrient sensing,RRAGD,True
+5,Deregulated nutrient sensing,SHC1,True
+5,Deregulated nutrient sensing,SIRT1,True
+5,Deregulated nutrient sensing,SOCS2,True
+5,Deregulated nutrient sensing,SOS2,True
+5,Deregulated nutrient sensing,SYAP1,True
+5,Deregulated nutrient sensing,TELO2,True
+5,Deregulated nutrient sensing,TRIM72,True
+5,Deregulated nutrient sensing,WNT1,True
+5,Deregulated nutrient sensing,ZMPSTE24,True
+5,Disabled macroautophagy,ANXA7,True
+5,Disabled macroautophagy,ATG12,True
+5,Disabled macroautophagy,ATG4B,True
+5,Disabled macroautophagy,ATG5,True
+5,Disabled macroautophagy,ATP2A2,True
+5,Disabled macroautophagy,BECN1,True
+5,Disabled macroautophagy,BNIP3,True
+5,Disabled macroautophagy,CISD2,True
+5,Disabled macroautophagy,DRD2,True
+5,Disabled macroautophagy,FBXL4,True
+5,Disabled macroautophagy,FOXO1,True
+5,Disabled macroautophagy,FUNDC2,True
+5,Disabled macroautophagy,GPR137B,True
+5,Disabled macroautophagy,HERC1,True
+5,Disabled macroautophagy,HMGB1,True
+5,Disabled macroautophagy,IFI16,True
+5,Disabled macroautophagy,NHLRC1,True
+5,Disabled macroautophagy,NPC1,True
+5,Disabled macroautophagy,OGT,True
+5,Disabled macroautophagy,PARK7,True
+5,Disabled macroautophagy,PIK3CB,True
+5,Disabled macroautophagy,PSEN1,True
+5,Disabled macroautophagy,RAB1A,True
+5,Disabled macroautophagy,RAB33B,True
+5,Disabled macroautophagy,S100A8,True
+5,Disabled macroautophagy,S100A9,True
+5,Disabled macroautophagy,SIRT2,True
+5,Disabled macroautophagy,SQSTM1,True
+5,Disabled macroautophagy,TCIRG1,True
+5,Disabled macroautophagy,TMBIM6,True
+5,Disabled macroautophagy,TOLLIP,True
+5,Disabled macroautophagy,TP53,True
+5,Disabled macroautophagy,TP53INP1,True
+5,Disabled macroautophagy,USP10,True
+5,Disabled macroautophagy,USP13,True
+5,Disabled macroautophagy,VCP,True
+5,Disabled macroautophagy,XBP1,True
+5,Epigenetic alterations,AASS,True
+5,Epigenetic alterations,ABLIM2,True
+5,Epigenetic alterations,ACVR2A,True
+5,Epigenetic alterations,ADIRF,True
+5,Epigenetic alterations,ADRB2,True
+5,Epigenetic alterations,AGO2,True
+5,Epigenetic alterations,AHR,True
+5,Epigenetic alterations,AIP,True
+5,Epigenetic alterations,AKT1,True
+5,Epigenetic alterations,ANP32B,True
+5,Epigenetic alterations,ANXA4,True
+5,Epigenetic alterations,APBB1,True
+5,Epigenetic alterations,APEX1,True
+5,Epigenetic alterations,APP,True
+5,Epigenetic alterations,AR,True
+5,Epigenetic alterations,ARMCX3,True
+5,Epigenetic alterations,ASCL1,True
+5,Epigenetic alterations,ASF1A,True
+5,Epigenetic alterations,ASXL1,True
+5,Epigenetic alterations,ATF2,True
+5,Epigenetic alterations,ATM,True
+5,Epigenetic alterations,ATRX,True
+5,Epigenetic alterations,BACH2,True
+5,Epigenetic alterations,BAZ2A,True
+5,Epigenetic alterations,BCL11A,True
+5,Epigenetic alterations,BCL11B,True
+5,Epigenetic alterations,BCL3,True
+5,Epigenetic alterations,BCL6,True
+5,Epigenetic alterations,BEND3,True
+5,Epigenetic alterations,BHLHE41,True
+5,Epigenetic alterations,BIN1,True
+5,Epigenetic alterations,BMI1,True
+5,Epigenetic alterations,BMP5,True
+5,Epigenetic alterations,BRCA1,True
+5,Epigenetic alterations,BRCA2,True
+5,Epigenetic alterations,BRD1,True
+5,Epigenetic alterations,BRD2,True
+5,Epigenetic alterations,C1QBP,True
+5,Epigenetic alterations,C5AR1,True
+5,Epigenetic alterations,CAMTA1,True
+5,Epigenetic alterations,CAV1,True
+5,Epigenetic alterations,CBFA2T2,True
+5,Epigenetic alterations,CBX4,True
+5,Epigenetic alterations,CBX5,True
+5,Epigenetic alterations,CCND1,True
+5,Epigenetic alterations,CCNH,True
+5,Epigenetic alterations,CCNL2,True
+5,Epigenetic alterations,CD28,True
+5,Epigenetic alterations,CDC5L,True
+5,Epigenetic alterations,CDH13,True
+5,Epigenetic alterations,CDK2,True
+5,Epigenetic alterations,CDK7,True
+5,Epigenetic alterations,CEBPA,True
+5,Epigenetic alterations,CEBPB,True
+5,Epigenetic alterations,CFDP1,True
+5,Epigenetic alterations,CITED2,True
+5,Epigenetic alterations,CLOCK,True
+5,Epigenetic alterations,CNOT8,True
+5,Epigenetic alterations,COL4A2,True
+5,Epigenetic alterations,COPS5,True
+5,Epigenetic alterations,CREB1,True
+5,Epigenetic alterations,CREBBP,True
+5,Epigenetic alterations,CREBL2,True
+5,Epigenetic alterations,CREBZF,True
+5,Epigenetic alterations,CRTC3,True
+5,Epigenetic alterations,CRY2,True
+5,Epigenetic alterations,CTBP1,True
+5,Epigenetic alterations,CTNNB1,True
+5,Epigenetic alterations,CUL4B,True
+5,Epigenetic alterations,CX3CL1,True
+5,Epigenetic alterations,CXCL10,True
+5,Epigenetic alterations,CXXC1,True
+5,Epigenetic alterations,DDIT3,True
+5,Epigenetic alterations,DDX17,True
+5,Epigenetic alterations,DDX23,True
+5,Epigenetic alterations,DDX3X,True
+5,Epigenetic alterations,DEAF1,True
+5,Epigenetic alterations,DHX9,True
+5,Epigenetic alterations,DICER1,True
+5,Epigenetic alterations,DIDO1,True
+5,Epigenetic alterations,DLG1,True
+5,Epigenetic alterations,DMRT2,True
+5,Epigenetic alterations,DPF2,True
+5,Epigenetic alterations,DRD2,True
+5,Epigenetic alterations,DVL2,True
+5,Epigenetic alterations,DYRK1A,True
+5,Epigenetic alterations,E2F1,True
+5,Epigenetic alterations,E2F4,True
+5,Epigenetic alterations,EBF1,True
+5,Epigenetic alterations,EFCAB7,True
+5,Epigenetic alterations,EGFR,True
+5,Epigenetic alterations,EGLN1,True
+5,Epigenetic alterations,EGR1,True
+5,Epigenetic alterations,EGR2,True
+5,Epigenetic alterations,EGR3,True
+5,Epigenetic alterations,EHMT1,True
+5,Epigenetic alterations,EIF5A,True
+5,Epigenetic alterations,ELF2,True
+5,Epigenetic alterations,ELL2,True
+5,Epigenetic alterations,EP300,True
+5,Epigenetic alterations,EP400,True
+5,Epigenetic alterations,EPC1,True
+5,Epigenetic alterations,ERCC2,True
+5,Epigenetic alterations,ERCC3,True
+5,Epigenetic alterations,ESR1,True
+5,Epigenetic alterations,ESR2,True
+5,Epigenetic alterations,ETS2,True
+5,Epigenetic alterations,ETV6,True
+5,Epigenetic alterations,EWSR1,True
+5,Epigenetic alterations,EYA1,True
+5,Epigenetic alterations,EZH2,True
+5,Epigenetic alterations,FGF1,True
+5,Epigenetic alterations,FGF2,True
+5,Epigenetic alterations,FGFR2,True
+5,Epigenetic alterations,FHOD1,True
+5,Epigenetic alterations,FLI1,True
+5,Epigenetic alterations,FOS,True
+5,Epigenetic alterations,FOSL2,True
+5,Epigenetic alterations,FOXC1,True
+5,Epigenetic alterations,FOXG1,True
+5,Epigenetic alterations,FOXJ3,True
+5,Epigenetic alterations,FOXM1,True
+5,Epigenetic alterations,FOXN3,True
+5,Epigenetic alterations,FOXO1,True
+5,Epigenetic alterations,FOXO3,True
+5,Epigenetic alterations,FOXO4,True
+5,Epigenetic alterations,FRK,True
+5,Epigenetic alterations,FST,True
+5,Epigenetic alterations,FUBP3,True
+5,Epigenetic alterations,FUS,True
+5,Epigenetic alterations,GABPA,True
+5,Epigenetic alterations,GADD45A,True
+5,Epigenetic alterations,GATAD1,True
+5,Epigenetic alterations,GLO1,True
+5,Epigenetic alterations,GLYR1,True
+5,Epigenetic alterations,GSK3A,True
+5,Epigenetic alterations,H1-10,True
+5,Epigenetic alterations,H3-3B,True
+5,Epigenetic alterations,H4C3,True
+5,Epigenetic alterations,HBP1,True
+5,Epigenetic alterations,HDAC1,True
+5,Epigenetic alterations,HDAC2,True
+5,Epigenetic alterations,HDAC3,True
+5,Epigenetic alterations,HDAC4,True
+5,Epigenetic alterations,HDAC5,True
+5,Epigenetic alterations,HDAC9,True
+5,Epigenetic alterations,HELLS,True
+5,Epigenetic alterations,HIC1,True
+5,Epigenetic alterations,HIF1A,True
+5,Epigenetic alterations,HINFP,True
+5,Epigenetic alterations,HIPK3,True
+5,Epigenetic alterations,HMGB1,True
+5,Epigenetic alterations,HMGB2,True
+5,Epigenetic alterations,HNF4A,True
+5,Epigenetic alterations,HNF4G,True
+5,Epigenetic alterations,HNRNPC,True
+5,Epigenetic alterations,HNRNPK,True
+5,Epigenetic alterations,HNRNPU,True
+5,Epigenetic alterations,HOPX,True
+5,Epigenetic alterations,HOXB2,True
+5,Epigenetic alterations,HOXB7,True
+5,Epigenetic alterations,HOXC4,True
+5,Epigenetic alterations,HRAS,True
+5,Epigenetic alterations,HSF1,True
+5,Epigenetic alterations,HSF2,True
+5,Epigenetic alterations,HTATSF1,True
+5,Epigenetic alterations,ID2,True
+5,Epigenetic alterations,IFI16,True
+5,Epigenetic alterations,IFNG,True
+5,Epigenetic alterations,IGBP1,True
+5,Epigenetic alterations,IGF1,True
+5,Epigenetic alterations,IGF2,True
+5,Epigenetic alterations,IKBKB,True
+5,Epigenetic alterations,IKZF1,True
+5,Epigenetic alterations,IL18,True
+5,Epigenetic alterations,IL1B,True
+5,Epigenetic alterations,IL2,True
+5,Epigenetic alterations,IL33,True
+5,Epigenetic alterations,IL6,True
+5,Epigenetic alterations,ING1,True
+5,Epigenetic alterations,ING2,True
+5,Epigenetic alterations,IRF7,True
+5,Epigenetic alterations,ITGA6,True
+5,Epigenetic alterations,JAK2,True
+5,Epigenetic alterations,JUN,True
+5,Epigenetic alterations,JUND,True
+5,Epigenetic alterations,KDM1A,True
+5,Epigenetic alterations,KDM2A,True
+5,Epigenetic alterations,KDM3B,True
+5,Epigenetic alterations,KDM5B,True
+5,Epigenetic alterations,KDM6B,True
+5,Epigenetic alterations,KDM7A,True
+5,Epigenetic alterations,KHDRBS1,True
+5,Epigenetic alterations,KLF13,True
+5,Epigenetic alterations,KLF3,True
+5,Epigenetic alterations,KLF4,True
+5,Epigenetic alterations,KLF5,True
+5,Epigenetic alterations,KLF6,True
+5,Epigenetic alterations,KLF7,True
+5,Epigenetic alterations,KLF9,True
+5,Epigenetic alterations,LEF1,True
+5,Epigenetic alterations,LEP,True
+5,Epigenetic alterations,LITAF,True
+5,Epigenetic alterations,LMNA,True
+5,Epigenetic alterations,LMNB1,True
+5,Epigenetic alterations,LPIN1,True
+5,Epigenetic alterations,LRRFIP1,True
+5,Epigenetic alterations,MAF,True
+5,Epigenetic alterations,MAFF,True
+5,Epigenetic alterations,MAFG,True
+5,Epigenetic alterations,MAGED1,True
+5,Epigenetic alterations,MAGED2,True
+5,Epigenetic alterations,MAP3K7,True
+5,Epigenetic alterations,MAPK14,True
+5,Epigenetic alterations,MAPK3,True
+5,Epigenetic alterations,MAX,True
+5,Epigenetic alterations,MDM2,True
+5,Epigenetic alterations,MED16,True
+5,Epigenetic alterations,MED21,True
+5,Epigenetic alterations,MIER2,True
+5,Epigenetic alterations,MLF1,True
+5,Epigenetic alterations,MLXIP,True
+5,Epigenetic alterations,MMP12,True
+5,Epigenetic alterations,MORF4L2,True
+5,Epigenetic alterations,MOSPD1,True
+5,Epigenetic alterations,MPHOSPH8,True
+5,Epigenetic alterations,MRPL12,True
+5,Epigenetic alterations,MTA2,True
+5,Epigenetic alterations,MTHFR,True
+5,Epigenetic alterations,MTRR,True
+5,Epigenetic alterations,MXD1,True
+5,Epigenetic alterations,MXI1,True
+5,Epigenetic alterations,MYBL1,True
+5,Epigenetic alterations,MYC,True
+5,Epigenetic alterations,MYO6,True
+5,Epigenetic alterations,MZF1,True
+5,Epigenetic alterations,NAMPT,True
+5,Epigenetic alterations,NAP1L1,True
+5,Epigenetic alterations,NAP1L2,True
+5,Epigenetic alterations,NCK1,True
+5,Epigenetic alterations,NCOA2,True
+5,Epigenetic alterations,NCOA3,True
+5,Epigenetic alterations,NCOR2,True
+5,Epigenetic alterations,NFATC2,True
+5,Epigenetic alterations,NFATC3,True
+5,Epigenetic alterations,NFE2L1,True
+5,Epigenetic alterations,NFE2L2,True
+5,Epigenetic alterations,NFKB1,True
+5,Epigenetic alterations,NFKB2,True
+5,Epigenetic alterations,NFKBIA,True
+5,Epigenetic alterations,NFX1,True
+5,Epigenetic alterations,NFYA,True
+5,Epigenetic alterations,NFYB,True
+5,Epigenetic alterations,NFYC,True
+5,Epigenetic alterations,NIPBL,True
+5,Epigenetic alterations,NKX2-2,True
+5,Epigenetic alterations,NKX3-1,True
+5,Epigenetic alterations,NLRC5,True
+5,Epigenetic alterations,NLRP3,True
+5,Epigenetic alterations,NME2,True
+5,Epigenetic alterations,NOG,True
+5,Epigenetic alterations,NOS1,True
+5,Epigenetic alterations,NOTCH1,True
+5,Epigenetic alterations,NOTCH2,True
+5,Epigenetic alterations,NOTCH3,True
+5,Epigenetic alterations,NOTCH4,True
+5,Epigenetic alterations,NPM1,True
+5,Epigenetic alterations,NR1D1,True
+5,Epigenetic alterations,NR1D2,True
+5,Epigenetic alterations,NR2C2,True
+5,Epigenetic alterations,NR2F2,True
+5,Epigenetic alterations,NR3C1,True
+5,Epigenetic alterations,NR4A1,True
+5,Epigenetic alterations,NR4A2,True
+5,Epigenetic alterations,NR4A3,True
+5,Epigenetic alterations,NRG1,True
+5,Epigenetic alterations,NRIP1,True
+5,Epigenetic alterations,NTMT1,True
+5,Epigenetic alterations,OGT,True
+5,Epigenetic alterations,OLIG2,True
+5,Epigenetic alterations,PAK1,True
+5,Epigenetic alterations,PAM,True
+5,Epigenetic alterations,PARK7,True
+5,Epigenetic alterations,PARP1,True
+5,Epigenetic alterations,PATZ1,True
+5,Epigenetic alterations,PAWR,True
+5,Epigenetic alterations,PBXIP1,True
+5,Epigenetic alterations,PCGF2,True
+5,Epigenetic alterations,PCNA,True
+5,Epigenetic alterations,PER2,True
+5,Epigenetic alterations,PFKM,True
+5,Epigenetic alterations,PHF20,True
+5,Epigenetic alterations,PHF3,True
+5,Epigenetic alterations,PIK3CA,True
+5,Epigenetic alterations,PIK3R1,True
+5,Epigenetic alterations,PIN1,True
+5,Epigenetic alterations,PLAG1,True
+5,Epigenetic alterations,PLAGL1,True
+5,Epigenetic alterations,PMF1,True
+5,Epigenetic alterations,POLR2J2,True
+5,Epigenetic alterations,POLR3K,True
+5,Epigenetic alterations,POLRMT,True
+5,Epigenetic alterations,POU1F1,True
+5,Epigenetic alterations,POU5F1,True
+5,Epigenetic alterations,PPARA,True
+5,Epigenetic alterations,PPARG,True
+5,Epigenetic alterations,PPARGC1A,True
+5,Epigenetic alterations,PPM1D,True
+5,Epigenetic alterations,PPP3R1,True
+5,Epigenetic alterations,PRKAR1A,True
+5,Epigenetic alterations,PRKCA,True
+5,Epigenetic alterations,PRKCB,True
+5,Epigenetic alterations,PRKDC,True
+5,Epigenetic alterations,PRMT2,True
+5,Epigenetic alterations,PROP1,True
+5,Epigenetic alterations,PROX2,True
+5,Epigenetic alterations,PSEN1,True
+5,Epigenetic alterations,PXN,True
+5,Epigenetic alterations,RAD21,True
+5,Epigenetic alterations,RAD51,True
+5,Epigenetic alterations,RALY,True
+5,Epigenetic alterations,RARA,True
+5,Epigenetic alterations,RB1,True
+5,Epigenetic alterations,RBBP4,True
+5,Epigenetic alterations,RBL2,True
+5,Epigenetic alterations,RBMX,True
+5,Epigenetic alterations,RBPJ,True
+5,Epigenetic alterations,RCOR3,True
+5,Epigenetic alterations,REL,True
+5,Epigenetic alterations,RELA,True
+5,Epigenetic alterations,RFX1,True
+5,Epigenetic alterations,RFX7,True
+5,Epigenetic alterations,RHOA,True
+5,Epigenetic alterations,RING1,True
+5,Epigenetic alterations,RLF,True
+5,Epigenetic alterations,RPL10,True
+5,Epigenetic alterations,RPS6KA3,True
+5,Epigenetic alterations,RPS6KA5,True
+5,Epigenetic alterations,RRP1B,True
+5,Epigenetic alterations,RUNX3,True
+5,Epigenetic alterations,RXRA,True
+5,Epigenetic alterations,RXRG,True
+5,Epigenetic alterations,S1PR1,True
+5,Epigenetic alterations,SAFB,True
+5,Epigenetic alterations,SALL2,True
+5,Epigenetic alterations,SATB1,True
+5,Epigenetic alterations,SFPQ,True
+5,Epigenetic alterations,SFRP2,True
+5,Epigenetic alterations,SIN3A,True
+5,Epigenetic alterations,SIRT1,True
+5,Epigenetic alterations,SIRT2,True
+5,Epigenetic alterations,SIRT3,True
+5,Epigenetic alterations,SIRT6,True
+5,Epigenetic alterations,SIRT7,True
+5,Epigenetic alterations,SKIL,True
+5,Epigenetic alterations,SMAD2,True
+5,Epigenetic alterations,SMAD3,True
+5,Epigenetic alterations,SMAD4,True
+5,Epigenetic alterations,SMARCA4,True
+5,Epigenetic alterations,SMARCA5,True
+5,Epigenetic alterations,SMARCE1,True
+5,Epigenetic alterations,SMCHD1,True
+5,Epigenetic alterations,SNAI1,True
+5,Epigenetic alterations,SNAI2,True
+5,Epigenetic alterations,SNAPC1,True
+5,Epigenetic alterations,SNCA,True
+5,Epigenetic alterations,SNW1,True
+5,Epigenetic alterations,SOD2,True
+5,Epigenetic alterations,SOX13,True
+5,Epigenetic alterations,SOX15,True
+5,Epigenetic alterations,SOX2,True
+5,Epigenetic alterations,SOX4,True
+5,Epigenetic alterations,SOX6,True
+5,Epigenetic alterations,SP1,True
+5,Epigenetic alterations,SP100,True
+5,Epigenetic alterations,SPHK2,True
+5,Epigenetic alterations,SQSTM1,True
+5,Epigenetic alterations,STAT3,True
+5,Epigenetic alterations,STAT5A,True
+5,Epigenetic alterations,STAT5B,True
+5,Epigenetic alterations,SUB1,True
+5,Epigenetic alterations,SUMO2,True
+5,Epigenetic alterations,TAF5,True
+5,Epigenetic alterations,TAF6L,True
+5,Epigenetic alterations,TAF9,True
+5,Epigenetic alterations,TBK1,True
+5,Epigenetic alterations,TBL1X,True
+5,Epigenetic alterations,TBP,True
+5,Epigenetic alterations,TBX3,True
+5,Epigenetic alterations,TCERG1,True
+5,Epigenetic alterations,TCF3,True
+5,Epigenetic alterations,TFAP2A,True
+5,Epigenetic alterations,TFDP1,True
+5,Epigenetic alterations,TFDP2,True
+5,Epigenetic alterations,TGFB1,True
+5,Epigenetic alterations,TGIF1,True
+5,Epigenetic alterations,TGM2,True
+5,Epigenetic alterations,TLR2,True
+5,Epigenetic alterations,TLR3,True
+5,Epigenetic alterations,TLR4,True
+5,Epigenetic alterations,TLR7,True
+5,Epigenetic alterations,TNF,True
+5,Epigenetic alterations,TNFSF8,True
+5,Epigenetic alterations,TOP1,True
+5,Epigenetic alterations,TOPORS,True
+5,Epigenetic alterations,TOX,True
+5,Epigenetic alterations,TP53,True
+5,Epigenetic alterations,TP53BP1,True
+5,Epigenetic alterations,TP63,True
+5,Epigenetic alterations,TP73,True
+5,Epigenetic alterations,TRIM33,True
+5,Epigenetic alterations,TRMT112,True
+5,Epigenetic alterations,TRPV1,True
+5,Epigenetic alterations,TSC22D1,True
+5,Epigenetic alterations,TSC22D3,True
+5,Epigenetic alterations,TSPYL2,True
+5,Epigenetic alterations,TTF2,True
+5,Epigenetic alterations,TXK,True
+5,Epigenetic alterations,TXN,True
+5,Epigenetic alterations,TXNIP,True
+5,Epigenetic alterations,UBE2B,True
+5,Epigenetic alterations,UBE2D3,True
+5,Epigenetic alterations,UBP1,True
+5,Epigenetic alterations,UCP1,True
+5,Epigenetic alterations,USF2,True
+5,Epigenetic alterations,USP3,True
+5,Epigenetic alterations,UXT,True
+5,Epigenetic alterations,VEGFA,True
+5,Epigenetic alterations,VHL,True
+5,Epigenetic alterations,WDR77,True
+5,Epigenetic alterations,WFS1,True
+5,Epigenetic alterations,WNT1,True
+5,Epigenetic alterations,WNT10B,True
+5,Epigenetic alterations,WNT2,True
+5,Epigenetic alterations,WNT3A,True
+5,Epigenetic alterations,WNT5A,True
+5,Epigenetic alterations,WNT7A,True
+5,Epigenetic alterations,WWOX,True
+5,Epigenetic alterations,XBP1,True
+5,Epigenetic alterations,XRCC6,True
+5,Epigenetic alterations,YAP1,True
+5,Epigenetic alterations,YES1,True
+5,Epigenetic alterations,YWHAZ,True
+5,Epigenetic alterations,YY1,True
+5,Epigenetic alterations,ZBTB1,True
+5,Epigenetic alterations,ZBTB18,True
+5,Epigenetic alterations,ZBTB25,True
+5,Epigenetic alterations,ZBTB43,True
+5,Epigenetic alterations,ZBTB8A,True
+5,Epigenetic alterations,ZEB1,True
+5,Epigenetic alterations,ZEB2,True
+5,Epigenetic alterations,ZFHX3,True
+5,Epigenetic alterations,ZFP36,True
+5,Epigenetic alterations,ZFP64,True
+5,Epigenetic alterations,ZFP69B,True
+5,Epigenetic alterations,ZHX2,True
+5,Epigenetic alterations,ZMIZ1,True
+5,Epigenetic alterations,ZMIZ2,True
+5,Epigenetic alterations,ZMPSTE24,True
+5,Epigenetic alterations,ZNF131,True
+5,Epigenetic alterations,ZNF136,True
+5,Epigenetic alterations,ZNF141,True
+5,Epigenetic alterations,ZNF19,True
+5,Epigenetic alterations,ZNF22,True
+5,Epigenetic alterations,ZNF226,True
+5,Epigenetic alterations,ZNF232,True
+5,Epigenetic alterations,ZNF264,True
+5,Epigenetic alterations,ZNF266,True
+5,Epigenetic alterations,ZNF267,True
+5,Epigenetic alterations,ZNF273,True
+5,Epigenetic alterations,ZNF274,True
+5,Epigenetic alterations,ZNF32,True
+5,Epigenetic alterations,ZNF415,True
+5,Epigenetic alterations,ZNF419,True
+5,Epigenetic alterations,ZNF423,True
+5,Epigenetic alterations,ZNF430,True
+5,Epigenetic alterations,ZNF454,True
+5,Epigenetic alterations,ZNF557,True
+5,Epigenetic alterations,ZNF571,True
+5,Epigenetic alterations,ZNF576,True
+5,Epigenetic alterations,ZNF577,True
+5,Epigenetic alterations,ZNF586,True
+5,Epigenetic alterations,ZNF652,True
+5,Epigenetic alterations,ZNF785,True
+5,Epigenetic alterations,ZNF91,True
+5,Epigenetic alterations,ZSCAN18,True
+5,Epigenetic alterations,ZSCAN5A,True
+5,Exhaustion of stem cells,A2M,True
+5,Exhaustion of stem cells,ACE,True
+5,Exhaustion of stem cells,BCL2,True
+5,Exhaustion of stem cells,BMI1,True
+5,Exhaustion of stem cells,BRAF,True
+5,Exhaustion of stem cells,CTNNB1,True
+5,Exhaustion of stem cells,ERCC2,True
+5,Exhaustion of stem cells,ESR1,True
+5,Exhaustion of stem cells,EZH2,True
+5,Exhaustion of stem cells,FANCC,True
+5,Exhaustion of stem cells,FGFR2,True
+5,Exhaustion of stem cells,FOXO1,True
+5,Exhaustion of stem cells,FOXO3,True
+5,Exhaustion of stem cells,FOXO4,True
+5,Exhaustion of stem cells,FRZB,True
+5,Exhaustion of stem cells,FZD7,True
+5,Exhaustion of stem cells,ING2,True
+5,Exhaustion of stem cells,ITGB1,True
+5,Exhaustion of stem cells,KLF4,True
+5,Exhaustion of stem cells,MAPK14,True
+5,Exhaustion of stem cells,MED21,True
+5,Exhaustion of stem cells,MED28,True
+5,Exhaustion of stem cells,NIPBL,True
+5,Exhaustion of stem cells,NOG,True
+5,Exhaustion of stem cells,NOTCH1,True
+5,Exhaustion of stem cells,NRG1,True
+5,Exhaustion of stem cells,PAFAH1B1,True
+5,Exhaustion of stem cells,POU5F1,True
+5,Exhaustion of stem cells,RBPJ,True
+5,Exhaustion of stem cells,SFRP1,True
+5,Exhaustion of stem cells,SH2B3,True
+5,Exhaustion of stem cells,SMAD4,True
+5,Exhaustion of stem cells,SMC3,True
+5,Exhaustion of stem cells,SMC5,True
+5,Exhaustion of stem cells,SOX2,True
+5,Exhaustion of stem cells,SOX4,True
+5,Exhaustion of stem cells,STAT3,True
+5,Exhaustion of stem cells,TBX3,True
+5,Exhaustion of stem cells,TP53,True
+5,Exhaustion of stem cells,TP63,True
+5,Exhaustion of stem cells,WNT10A,True
+5,Exhaustion of stem cells,WNT3A,True
+5,Exhaustion of stem cells,WNT7A,True
+5,Exhaustion of stem cells,WNT9B,True
+5,Exhaustion of stem cells,XRCC5,True
+5,Exhaustion of stem cells,YAP1,True
+5,Exhaustion of stem cells,ZFP36,True
+5,Exhaustion of stem cells,ZFP36L2,True
+5,Exhaustion of stem cells,ZHX2,True
+5,Genomic instability,ADPRS,True
+5,Genomic instability,AGFG1,True
+5,Genomic instability,AGO4,True
+5,Genomic instability,AIFM1,True
+5,Genomic instability,AKAP8,True
+5,Genomic instability,AKT3,True
+5,Genomic instability,AKTIP,True
+5,Genomic instability,ALKBH7,True
+5,Genomic instability,ANXA1,True
+5,Genomic instability,APBB1,True
+5,Genomic instability,APC,True
+5,Genomic instability,APEX1,True
+5,Genomic instability,ASCC1,True
+5,Genomic instability,ASF1A,True
+5,Genomic instability,ATF2,True
+5,Genomic instability,ATM,True
+5,Genomic instability,ATR,True
+5,Genomic instability,ATRX,True
+5,Genomic instability,BCL2,True
+5,Genomic instability,BCL3,True
+5,Genomic instability,BCL6,True
+5,Genomic instability,BIN1,True
+5,Genomic instability,BLM,True
+5,Genomic instability,BRCA1,True
+5,Genomic instability,BRCA2,True
+5,Genomic instability,BUB1B,True
+5,Genomic instability,CASP2,True
+5,Genomic instability,CBS,True
+5,Genomic instability,CBX5,True
+5,Genomic instability,CCND1,True
+5,Genomic instability,CDC14B,True
+5,Genomic instability,CDC5L,True
+5,Genomic instability,CDK2,True
+5,Genomic instability,CDK7,True
+5,Genomic instability,CDKN1A,True
+5,Genomic instability,CENPO,True
+5,Genomic instability,CHRNA4,True
+5,Genomic instability,CHTF18,True
+5,Genomic instability,CRADD,True
+5,Genomic instability,CRY2,True
+5,Genomic instability,CSNK1E,True
+5,Genomic instability,CUL4B,True
+5,Genomic instability,DCLRE1C,True
+5,Genomic instability,DDIT3,True
+5,Genomic instability,DDX11,True
+5,Genomic instability,DDX3X,True
+5,Genomic instability,DFFB,True
+5,Genomic instability,DHX9,True
+5,Genomic instability,DICER1,True
+5,Genomic instability,DYRK2,True
+5,Genomic instability,EP400,True
+5,Genomic instability,EPC1,True
+5,Genomic instability,ERCC1,True
+5,Genomic instability,ERCC2,True
+5,Genomic instability,ERCC3,True
+5,Genomic instability,ERCC4,True
+5,Genomic instability,ERCC5,True
+5,Genomic instability,ERCC8,True
+5,Genomic instability,EXO1,True
+5,Genomic instability,EYA1,True
+5,Genomic instability,FANCC,True
+5,Genomic instability,FANCG,True
+5,Genomic instability,FANCL,True
+5,Genomic instability,FEN1,True
+5,Genomic instability,FH,True
+5,Genomic instability,FOXM1,True
+5,Genomic instability,FOXO1,True
+5,Genomic instability,FZR1,True
+5,Genomic instability,G3BP1,True
+5,Genomic instability,GADD45A,True
+5,Genomic instability,GLRX2,True
+5,Genomic instability,H1-10,True
+5,Genomic instability,H3-3B,True
+5,Genomic instability,H4C3,True
+5,Genomic instability,HABP4,True
+5,Genomic instability,HINFP,True
+5,Genomic instability,HMGB1,True
+5,Genomic instability,HMGB2,True
+5,Genomic instability,HSF1,True
+5,Genomic instability,HSP90AA1,True
+5,Genomic instability,HSP90AB1,True
+5,Genomic instability,HSPA2,True
+5,Genomic instability,IRAG2,True
+5,Genomic instability,IRF7,True
+5,Genomic instability,KDM1A,True
+5,Genomic instability,KDM2A,True
+5,Genomic instability,LMNA,True
+5,Genomic instability,LMNB1,True
+5,Genomic instability,LONP1,True
+5,Genomic instability,LPIN1,True
+5,Genomic instability,MAPK1,True
+5,Genomic instability,MBD4,True
+5,Genomic instability,MCM4,True
+5,Genomic instability,MCM7,True
+5,Genomic instability,MCTS1,True
+5,Genomic instability,MDC1,True
+5,Genomic instability,MICA,True
+5,Genomic instability,MLH1,True
+5,Genomic instability,MLH3,True
+5,Genomic instability,MORF4L2,True
+5,Genomic instability,MRE11,True
+5,Genomic instability,MSH2,True
+5,Genomic instability,MSH5,True
+5,Genomic instability,MSH6,True
+5,Genomic instability,MTOR,True
+5,Genomic instability,MYC,True
+5,Genomic instability,MYO6,True
+5,Genomic instability,NABP2,True
+5,Genomic instability,NBN,True
+5,Genomic instability,NDC1,True
+5,Genomic instability,NDEL1,True
+5,Genomic instability,NECTIN2,True
+5,Genomic instability,NFATC2,True
+5,Genomic instability,NIPBL,True
+5,Genomic instability,NPM1,True
+5,Genomic instability,NUDT1,True
+5,Genomic instability,NUMA1,True
+5,Genomic instability,NUP153,True
+5,Genomic instability,NUP98,True
+5,Genomic instability,NUSAP1,True
+5,Genomic instability,OGG1,True
+5,Genomic instability,PAFAH1B1,True
+5,Genomic instability,PAK1,True
+5,Genomic instability,PARK7,True
+5,Genomic instability,PARP1,True
+5,Genomic instability,PCNA,True
+5,Genomic instability,PDS5A,True
+5,Genomic instability,PIERCE1,True
+5,Genomic instability,PITPNB,True
+5,Genomic instability,PMAIP1,True
+5,Genomic instability,PML,True
+5,Genomic instability,PNKP,True
+5,Genomic instability,POLA1,True
+5,Genomic instability,POLB,True
+5,Genomic instability,POLD1,True
+5,Genomic instability,POLI,True
+5,Genomic instability,POLR1F,True
+5,Genomic instability,POLR2J2,True
+5,Genomic instability,POLR3K,True
+5,Genomic instability,PPP2R1A,True
+5,Genomic instability,PRIM1,True
+5,Genomic instability,PRKCA,True
+5,Genomic instability,PRKCB,True
+5,Genomic instability,PRKDC,True
+5,Genomic instability,PSEN1,True
+5,Genomic instability,PTTG1,True
+5,Genomic instability,PUM2,True
+5,Genomic instability,RAD21,True
+5,Genomic instability,RAD23A,True
+5,Genomic instability,RAD23B,True
+5,Genomic instability,RAD50,True
+5,Genomic instability,RAD51,True
+5,Genomic instability,RAD51B,True
+5,Genomic instability,RAD52,True
+5,Genomic instability,RAE1,True
+5,Genomic instability,RAN,True
+5,Genomic instability,RECQL4,True
+5,Genomic instability,RPA1,True
+5,Genomic instability,RPA3,True
+5,Genomic instability,RPTOR,True
+5,Genomic instability,RRM1,True
+5,Genomic instability,RTN4,True
+5,Genomic instability,SERBP1,True
+5,Genomic instability,SFPQ,True
+5,Genomic instability,SGK1,True
+5,Genomic instability,SIRT1,True
+5,Genomic instability,SIRT4,True
+5,Genomic instability,SIRT6,True
+5,Genomic instability,SIRT7,True
+5,Genomic instability,SLX1B,True
+5,Genomic instability,SMARCA5,True
+5,Genomic instability,SMC3,True
+5,Genomic instability,SMC4,True
+5,Genomic instability,SMC5,True
+5,Genomic instability,SMCHD1,True
+5,Genomic instability,SP100,True
+5,Genomic instability,SPRTN,True
+5,Genomic instability,STAG1,True
+5,Genomic instability,STAG2,True
+5,Genomic instability,STUB1,True
+5,Genomic instability,SUMO1,True
+5,Genomic instability,SUN1,True
+5,Genomic instability,SUPV3L1,True
+5,Genomic instability,TAF9,True
+5,Genomic instability,TELO2,True
+5,Genomic instability,TEP1,True
+5,Genomic instability,TERF1,True
+5,Genomic instability,TERF2,True
+5,Genomic instability,TERT,True
+5,Genomic instability,TIMELESS,True
+5,Genomic instability,TOP1,True
+5,Genomic instability,TOP2B,True
+5,Genomic instability,TOP3B,True
+5,Genomic instability,TOPORS,True
+5,Genomic instability,TP53,True
+5,Genomic instability,TP53BP1,True
+5,Genomic instability,TP73,True
+5,Genomic instability,TRIP12,True
+5,Genomic instability,TTF2,True
+5,Genomic instability,UBE2B,True
+5,Genomic instability,UBE2D3,True
+5,Genomic instability,UBR5,True
+5,Genomic instability,UPF1,True
+5,Genomic instability,USP1,True
+5,Genomic instability,USP10,True
+5,Genomic instability,USP3,True
+5,Genomic instability,VCP,True
+5,Genomic instability,WDR33,True
+5,Genomic instability,WDR4,True
+5,Genomic instability,WRN,True
+5,Genomic instability,XPA,True
+5,Genomic instability,XRCC1,True
+5,Genomic instability,XRCC2,True
+5,Genomic instability,XRCC5,True
+5,Genomic instability,XRCC6,True
+5,Genomic instability,YAP1,True
+5,Genomic instability,YY1,True
+5,Genomic instability,ZBTB1,True
+5,Genomic instability,ZMAT3,True
+5,Genomic instability,ZMPSTE24,True
+5,Genomic instability,ZW10,True
+5,Loss of proteostasis,ACAN,True
+5,Loss of proteostasis,ACE,True
+5,Loss of proteostasis,ACE2,True
+5,Loss of proteostasis,ADAM10,True
+5,Loss of proteostasis,ADAM8,True
+5,Loss of proteostasis,ADAMTS1,True
+5,Loss of proteostasis,ADAMTS20,True
+5,Loss of proteostasis,ADAMTS5,True
+5,Loss of proteostasis,AKT1,True
+5,Loss of proteostasis,ANAPC5,True
+5,Loss of proteostasis,APC,True
+5,Loss of proteostasis,APPBP2,True
+5,Loss of proteostasis,ARIH1,True
+5,Loss of proteostasis,ASXL1,True
+5,Loss of proteostasis,ATG4B,True
+5,Loss of proteostasis,BACE2,True
+5,Loss of proteostasis,BAD,True
+5,Loss of proteostasis,BAK1,True
+5,Loss of proteostasis,BIRC2,True
+5,Loss of proteostasis,BLMH,True
+5,Loss of proteostasis,BRCA1,True
+5,Loss of proteostasis,BTRC,True
+5,Loss of proteostasis,C1S,True
+5,Loss of proteostasis,C2,True
+5,Loss of proteostasis,CAPN15,True
+5,Loss of proteostasis,CAPN2,True
+5,Loss of proteostasis,CAPN7,True
+5,Loss of proteostasis,CASP1,True
+5,Loss of proteostasis,CASP10,True
+5,Loss of proteostasis,CASP2,True
+5,Loss of proteostasis,CD2AP,True
+5,Loss of proteostasis,CDC16,True
+5,Loss of proteostasis,CDC26,True
+5,Loss of proteostasis,CFB,True
+5,Loss of proteostasis,CFH,True
+5,Loss of proteostasis,CFLAR,True
+5,Loss of proteostasis,CLOCK,True
+5,Loss of proteostasis,CLPX,True
+5,Loss of proteostasis,CLU,True
+5,Loss of proteostasis,COPS5,True
+5,Loss of proteostasis,COPS6,True
+5,Loss of proteostasis,CPD,True
+5,Loss of proteostasis,CPNE1,True
+5,Loss of proteostasis,CSNK1A1,True
+5,Loss of proteostasis,CSNK2A1,True
+5,Loss of proteostasis,CTNNB1,True
+5,Loss of proteostasis,CTSA,True
+5,Loss of proteostasis,CUL4B,True
+5,Loss of proteostasis,CYCS,True
+5,Loss of proteostasis,DDIT3,True
+5,Loss of proteostasis,DERL1,True
+5,Loss of proteostasis,DLD,True
+5,Loss of proteostasis,DNAJC7,True
+5,Loss of proteostasis,DPEP2,True
+5,Loss of proteostasis,ECE1,True
+5,Loss of proteostasis,ECPAS,True
+5,Loss of proteostasis,ERAP2,True
+5,Loss of proteostasis,ERCC8,True
+5,Loss of proteostasis,FBXL4,True
+5,Loss of proteostasis,FBXO21,True
+5,Loss of proteostasis,FBXO22,True
+5,Loss of proteostasis,FBXW11,True
+5,Loss of proteostasis,FKBP1A,True
+5,Loss of proteostasis,FKBP5,True
+5,Loss of proteostasis,FOLH1,True
+5,Loss of proteostasis,FURIN,True
+5,Loss of proteostasis,FXN,True
+5,Loss of proteostasis,FZR1,True
+5,Loss of proteostasis,GET4,True
+5,Loss of proteostasis,GGT1,True
+5,Loss of proteostasis,GLG1,True
+5,Loss of proteostasis,GRIN2A,True
+5,Loss of proteostasis,GSK3A,True
+5,Loss of proteostasis,GSK3B,True
+5,Loss of proteostasis,HERC3,True
+5,Loss of proteostasis,HERC4,True
+5,Loss of proteostasis,HERC6,True
+5,Loss of proteostasis,HP,True
+5,Loss of proteostasis,HPN,True
+5,Loss of proteostasis,HSP90AA1,True
+5,Loss of proteostasis,HSP90AB1,True
+5,Loss of proteostasis,HSP90B1,True
+5,Loss of proteostasis,HSPA13,True
+5,Loss of proteostasis,HSPA14,True
+5,Loss of proteostasis,HSPA2,True
+5,Loss of proteostasis,HSPA8,True
+5,Loss of proteostasis,HSPA9,True
+5,Loss of proteostasis,HSPD1,True
+5,Loss of proteostasis,HTRA1,True
+5,Loss of proteostasis,HTRA2,True
+5,Loss of proteostasis,HYPK,True
+5,Loss of proteostasis,IDE,True
+5,Loss of proteostasis,IFI16,True
+5,Loss of proteostasis,ITCH,True
+5,Loss of proteostasis,KBTBD6,True
+5,Loss of proteostasis,LACTB,True
+5,Loss of proteostasis,LNPEP,True
+5,Loss of proteostasis,LONP1,True
+5,Loss of proteostasis,LPA,True
+5,Loss of proteostasis,LRP8,True
+5,Loss of proteostasis,MDM2,True
+5,Loss of proteostasis,MIPEP,True
+5,Loss of proteostasis,MMP1,True
+5,Loss of proteostasis,MMP12,True
+5,Loss of proteostasis,MMP13,True
+5,Loss of proteostasis,MMP14,True
+5,Loss of proteostasis,MMP16,True
+5,Loss of proteostasis,MMP17,True
+5,Loss of proteostasis,MMP2,True
+5,Loss of proteostasis,MMP20,True
+5,Loss of proteostasis,MMP25,True
+5,Loss of proteostasis,MMP3,True
+5,Loss of proteostasis,MMP7,True
+5,Loss of proteostasis,MMP9,True
+5,Loss of proteostasis,NDFIP1,True
+5,Loss of proteostasis,NEDD4,True
+5,Loss of proteostasis,NFE2L2,True
+5,Loss of proteostasis,NHLRC1,True
+5,Loss of proteostasis,NLRP1,True
+5,Loss of proteostasis,NR1D1,True
+5,Loss of proteostasis,NUP98,True
+5,Loss of proteostasis,OGT,True
+5,Loss of proteostasis,OTUD4,True
+5,Loss of proteostasis,PAPPA,True
+5,Loss of proteostasis,PARK7,True
+5,Loss of proteostasis,PARP1,True
+5,Loss of proteostasis,PCSK9,True
+5,Loss of proteostasis,PERP,True
+5,Loss of proteostasis,PEX5,True
+5,Loss of proteostasis,PGK1,True
+5,Loss of proteostasis,PGPEP1,True
+5,Loss of proteostasis,PIGK,True
+5,Loss of proteostasis,PLAU,True
+5,Loss of proteostasis,PMAIP1,True
+5,Loss of proteostasis,PML,True
+5,Loss of proteostasis,PPP2R5C,True
+5,Loss of proteostasis,PREPL,True
+5,Loss of proteostasis,PRKCQ,True
+5,Loss of proteostasis,PSEN1,True
+5,Loss of proteostasis,PSMB4,True
+5,Loss of proteostasis,PSMC6,True
+5,Loss of proteostasis,RAD23A,True
+5,Loss of proteostasis,RAD23B,True
+5,Loss of proteostasis,RBMX,True
+5,Loss of proteostasis,RELN,True
+5,Loss of proteostasis,RET,True
+5,Loss of proteostasis,RNF103,True
+5,Loss of proteostasis,RNF114,True
+5,Loss of proteostasis,RNF123,True
+5,Loss of proteostasis,RNF144A,True
+5,Loss of proteostasis,RNF5,True
+5,Loss of proteostasis,RNF6,True
+5,Loss of proteostasis,SCPEP1,True
+5,Loss of proteostasis,SENP7,True
+5,Loss of proteostasis,SGTA,True
+5,Loss of proteostasis,SIAH1,True
+5,Loss of proteostasis,SIRT1,True
+5,Loss of proteostasis,SIRT2,True
+5,Loss of proteostasis,SPON1,True
+5,Loss of proteostasis,SPRTN,True
+5,Loss of proteostasis,SQSTM1,True
+5,Loss of proteostasis,ST13,True
+5,Loss of proteostasis,STUB1,True
+5,Loss of proteostasis,TAF5,True
+5,Loss of proteostasis,TAF6L,True
+5,Loss of proteostasis,TAF9,True
+5,Loss of proteostasis,TAX1BP3,True
+5,Loss of proteostasis,TBL1X,True
+5,Loss of proteostasis,TGFB1,True
+5,Loss of proteostasis,TGM2,True
+5,Loss of proteostasis,TMPRSS2,True
+5,Loss of proteostasis,TOLLIP,True
+5,Loss of proteostasis,TOPORS,True
+5,Loss of proteostasis,TPP2,True
+5,Loss of proteostasis,TRAP1,True
+5,Loss of proteostasis,TRIM38,True
+5,Loss of proteostasis,TRIM58,True
+5,Loss of proteostasis,TRIM72,True
+5,Loss of proteostasis,TRIP12,True
+5,Loss of proteostasis,UBE2B,True
+5,Loss of proteostasis,UBE2D2,True
+5,Loss of proteostasis,UBE2D3,True
+5,Loss of proteostasis,UBE2H,True
+5,Loss of proteostasis,UBE2S,True
+5,Loss of proteostasis,UCHL1,True
+5,Loss of proteostasis,UCHL3,True
+5,Loss of proteostasis,UQCRC2,True
+5,Loss of proteostasis,USP1,True
+5,Loss of proteostasis,USP10,True
+5,Loss of proteostasis,USP13,True
+5,Loss of proteostasis,USP14,True
+5,Loss of proteostasis,USP25,True
+5,Loss of proteostasis,USP3,True
+5,Loss of proteostasis,USP42,True
+5,Loss of proteostasis,USP46,True
+5,Loss of proteostasis,USP54,True
+5,Loss of proteostasis,USP6,True
+5,Loss of proteostasis,VASH1,True
+5,Loss of proteostasis,VCP,True
+5,Loss of proteostasis,VHL,True
+5,Loss of proteostasis,WDR91,True
+5,Loss of proteostasis,WFS1,True
+5,Loss of proteostasis,WIPF1,True
+5,Loss of proteostasis,WNT1,True
+5,Loss of proteostasis,XBP1,True
+5,Loss of proteostasis,ZER1,True
+5,Loss of proteostasis,ZFAND2A,True
+5,Loss of proteostasis,ZMPSTE24,True
+5,Mitochondrial dysfunction,AASS,True
+5,Mitochondrial dysfunction,ABCC4,True
+5,Mitochondrial dysfunction,ACAA2,True
+5,Mitochondrial dysfunction,ACADVL,True
+5,Mitochondrial dysfunction,ACOX1,True
+5,Mitochondrial dysfunction,ADH1A,True
+5,Mitochondrial dysfunction,ADH1B,True
+5,Mitochondrial dysfunction,AFG1L,True
+5,Mitochondrial dysfunction,AIFM1,True
+5,Mitochondrial dysfunction,AKR1C2,True
+5,Mitochondrial dysfunction,AKT1,True
+5,Mitochondrial dysfunction,AKT3,True
+5,Mitochondrial dysfunction,ALDH1B1,True
+5,Mitochondrial dysfunction,ALDH4A1,True
+5,Mitochondrial dysfunction,ALDH6A1,True
+5,Mitochondrial dysfunction,ALDH9A1,True
+5,Mitochondrial dysfunction,ALKBH7,True
+5,Mitochondrial dysfunction,ALOX12,True
+5,Mitochondrial dysfunction,ALOX5AP,True
+5,Mitochondrial dysfunction,AOX1,True
+5,Mitochondrial dysfunction,APEX1,True
+5,Mitochondrial dysfunction,ARMCX3,True
+5,Mitochondrial dysfunction,ATF2,True
+5,Mitochondrial dysfunction,ATG12,True
+5,Mitochondrial dysfunction,ATG4B,True
+5,Mitochondrial dysfunction,ATG5,True
+5,Mitochondrial dysfunction,ATP7A,True
+5,Mitochondrial dysfunction,BAD,True
+5,Mitochondrial dysfunction,BAK1,True
+5,Mitochondrial dysfunction,BAX,True
+5,Mitochondrial dysfunction,BBOX1,True
+5,Mitochondrial dysfunction,BCL2,True
+5,Mitochondrial dysfunction,BCL2L2,True
+5,Mitochondrial dysfunction,BCS1L,True
+5,Mitochondrial dysfunction,BECN1,True
+5,Mitochondrial dysfunction,BIK,True
+5,Mitochondrial dysfunction,BNIP3,True
+5,Mitochondrial dysfunction,BNIP3L,True
+5,Mitochondrial dysfunction,CAMK2A,True
+5,Mitochondrial dysfunction,CAT,True
+5,Mitochondrial dysfunction,CAV2,True
+5,Mitochondrial dysfunction,CBS,True
+5,Mitochondrial dysfunction,CDO1,True
+5,Mitochondrial dysfunction,CEBPA,True
+5,Mitochondrial dysfunction,CEP89,True
+5,Mitochondrial dysfunction,CERT1,True
+5,Mitochondrial dysfunction,CHCHD3,True
+5,Mitochondrial dysfunction,CHCHD4,True
+5,Mitochondrial dysfunction,CISD2,True
+5,Mitochondrial dysfunction,CLIC2,True
+5,Mitochondrial dysfunction,CLN8,True
+5,Mitochondrial dysfunction,CLU,True
+5,Mitochondrial dysfunction,COQ7,True
+5,Mitochondrial dysfunction,COX10,True
+5,Mitochondrial dysfunction,COX11,True
+5,Mitochondrial dysfunction,COX4I1,True
+5,Mitochondrial dysfunction,COX7A2,True
+5,Mitochondrial dysfunction,CTBP1,True
+5,Mitochondrial dysfunction,CYB561,True
+5,Mitochondrial dysfunction,CYB5R3,True
+5,Mitochondrial dysfunction,CYBB,True
+5,Mitochondrial dysfunction,CYC1,True
+5,Mitochondrial dysfunction,CYCS,True
+5,Mitochondrial dysfunction,CYGB,True
+5,Mitochondrial dysfunction,CYP19A1,True
+5,Mitochondrial dysfunction,CYP1B1,True
+5,Mitochondrial dysfunction,CYP2A6,True
+5,Mitochondrial dysfunction,CYP4X1,True
+5,Mitochondrial dysfunction,DDIT3,True
+5,Mitochondrial dysfunction,DDIT4,True
+5,Mitochondrial dysfunction,DECR1,True
+5,Mitochondrial dysfunction,DHFR,True
+5,Mitochondrial dysfunction,DHRS3,True
+5,Mitochondrial dysfunction,DLAT,True
+5,Mitochondrial dysfunction,DLD,True
+5,Mitochondrial dysfunction,DNM1L,True
+5,Mitochondrial dysfunction,DPYD,True
+5,Mitochondrial dysfunction,EGLN1,True
+5,Mitochondrial dysfunction,ETFDH,True
+5,Mitochondrial dysfunction,FADS1,True
+5,Mitochondrial dysfunction,FANCC,True
+5,Mitochondrial dysfunction,FANCG,True
+5,Mitochondrial dysfunction,FASTK,True
+5,Mitochondrial dysfunction,FAXDC2,True
+5,Mitochondrial dysfunction,FBXL4,True
+5,Mitochondrial dysfunction,FDXR,True
+5,Mitochondrial dysfunction,FEZ1,True
+5,Mitochondrial dysfunction,FOXO3,True
+5,Mitochondrial dysfunction,FUNDC2,True
+5,Mitochondrial dysfunction,FXN,True
+5,Mitochondrial dysfunction,G6PD,True
+5,Mitochondrial dysfunction,GCLC,True
+5,Mitochondrial dysfunction,GCLM,True
+5,Mitochondrial dysfunction,GLRX,True
+5,Mitochondrial dysfunction,GLRX2,True
+5,Mitochondrial dysfunction,GLRX3,True
+5,Mitochondrial dysfunction,GLUD1,True
+5,Mitochondrial dysfunction,GLYR1,True
+5,Mitochondrial dysfunction,GPX1,True
+5,Mitochondrial dysfunction,GPX4,True
+5,Mitochondrial dysfunction,GRHPR,True
+5,Mitochondrial dysfunction,GSK3A,True
+5,Mitochondrial dysfunction,GSK3B,True
+5,Mitochondrial dysfunction,GSR,True
+5,Mitochondrial dysfunction,GSTP1,True
+5,Mitochondrial dysfunction,GSTZ1,True
+5,Mitochondrial dysfunction,HADHA,True
+5,Mitochondrial dysfunction,HBA1,True
+5,Mitochondrial dysfunction,HBA2,True
+5,Mitochondrial dysfunction,HBB,True
+5,Mitochondrial dysfunction,HEBP2,True
+5,Mitochondrial dysfunction,HEPH,True
+5,Mitochondrial dysfunction,HIBADH,True
+5,Mitochondrial dysfunction,HMOX2,True
+5,Mitochondrial dysfunction,HPGD,True
+5,Mitochondrial dysfunction,HSD11B1,True
+5,Mitochondrial dysfunction,HSD17B6,True
+5,Mitochondrial dysfunction,HSD17B7,True
+5,Mitochondrial dysfunction,HSP90AA1,True
+5,Mitochondrial dysfunction,HSPA9,True
+5,Mitochondrial dysfunction,HSPD1,True
+5,Mitochondrial dysfunction,HTRA2,True
+5,Mitochondrial dysfunction,IDH1,True
+5,Mitochondrial dysfunction,IDH3A,True
+5,Mitochondrial dysfunction,IMMT,True
+5,Mitochondrial dysfunction,KDM1A,True
+5,Mitochondrial dysfunction,KDM2A,True
+5,Mitochondrial dysfunction,KDM3B,True
+5,Mitochondrial dysfunction,KDM5B,True
+5,Mitochondrial dysfunction,KDM6B,True
+5,Mitochondrial dysfunction,KDM7A,True
+5,Mitochondrial dysfunction,KDSR,True
+5,Mitochondrial dysfunction,LONP1,True
+5,Mitochondrial dysfunction,LOX,True
+5,Mitochondrial dysfunction,LOXL4,True
+5,Mitochondrial dysfunction,MAN2A1,True
+5,Mitochondrial dysfunction,MAOA,True
+5,Mitochondrial dysfunction,MAPK8,True
+5,Mitochondrial dysfunction,MAPT,True
+5,Mitochondrial dysfunction,MDH2,True
+5,Mitochondrial dysfunction,ME1,True
+5,Mitochondrial dysfunction,ME3,True
+5,Mitochondrial dysfunction,MGST1,True
+5,Mitochondrial dysfunction,MGST2,True
+5,Mitochondrial dysfunction,MICOS13,True
+5,Mitochondrial dysfunction,MRPL12,True
+5,Mitochondrial dysfunction,MRPL13,True
+5,Mitochondrial dysfunction,MRPL15,True
+5,Mitochondrial dysfunction,MRPL28,True
+5,Mitochondrial dysfunction,MRPL30,True
+5,Mitochondrial dysfunction,MRPL34,True
+5,Mitochondrial dysfunction,MRPL35,True
+5,Mitochondrial dysfunction,MRPL40,True
+5,Mitochondrial dysfunction,MRPL41,True
+5,Mitochondrial dysfunction,MRPL42,True
+5,Mitochondrial dysfunction,MRPL48,True
+5,Mitochondrial dysfunction,MRPL49,True
+5,Mitochondrial dysfunction,MRPS12,True
+5,Mitochondrial dysfunction,MRPS16,True
+5,Mitochondrial dysfunction,MRPS18B,True
+5,Mitochondrial dysfunction,MRPS24,True
+5,Mitochondrial dysfunction,MRPS25,True
+5,Mitochondrial dysfunction,MRPS28,True
+5,Mitochondrial dysfunction,MRPS33,True
+5,Mitochondrial dysfunction,MRPS5,True
+5,Mitochondrial dysfunction,MSRA,True
+5,Mitochondrial dysfunction,MSRB2,True
+5,Mitochondrial dysfunction,MT-CO1,True
+5,Mitochondrial dysfunction,MT-CYB,True
+5,Mitochondrial dysfunction,MT-ND4,True
+5,Mitochondrial dysfunction,MTFP1,True
+5,Mitochondrial dysfunction,MTHFD1,True
+5,Mitochondrial dysfunction,MTHFR,True
+5,Mitochondrial dysfunction,MTO1,True
+5,Mitochondrial dysfunction,MTRR,True
+5,Mitochondrial dysfunction,MTX2,True
+5,Mitochondrial dysfunction,NCF4,True
+5,Mitochondrial dysfunction,NDUFA9,True
+5,Mitochondrial dysfunction,NDUFB10,True
+5,Mitochondrial dysfunction,NDUFB3,True
+5,Mitochondrial dysfunction,NDUFB8,True
+5,Mitochondrial dysfunction,NDUFS2,True
+5,Mitochondrial dysfunction,NDUFS3,True
+5,Mitochondrial dysfunction,NDUFS4,True
+5,Mitochondrial dysfunction,NDUFS5,True
+5,Mitochondrial dysfunction,NDUFV3,True
+5,Mitochondrial dysfunction,NECTIN2,True
+5,Mitochondrial dysfunction,NFE2L2,True
+5,Mitochondrial dysfunction,NNT,True
+5,Mitochondrial dysfunction,NOS1,True
+5,Mitochondrial dysfunction,NOS3,True
+5,Mitochondrial dysfunction,NOX4,True
+5,Mitochondrial dysfunction,OGFOD2,True
+5,Mitochondrial dysfunction,OGT,True
+5,Mitochondrial dysfunction,OXA1L,True
+5,Mitochondrial dysfunction,PAM,True
+5,Mitochondrial dysfunction,PARK7,True
+5,Mitochondrial dysfunction,PARP1,True
+5,Mitochondrial dysfunction,PCBD1,True
+5,Mitochondrial dysfunction,PCBD2,True
+5,Mitochondrial dysfunction,PDGFB,True
+5,Mitochondrial dysfunction,PDHA1,True
+5,Mitochondrial dysfunction,PDHB,True
+5,Mitochondrial dysfunction,PECR,True
+5,Mitochondrial dysfunction,PEDS1,True
+5,Mitochondrial dysfunction,PEX5,True
+5,Mitochondrial dysfunction,PGK1,True
+5,Mitochondrial dysfunction,PMAIP1,True
+5,Mitochondrial dysfunction,POLRMT,True
+5,Mitochondrial dysfunction,PPARGC1A,True
+5,Mitochondrial dysfunction,PPIF,True
+5,Mitochondrial dysfunction,PRDX1,True
+5,Mitochondrial dysfunction,PRDX3,True
+5,Mitochondrial dysfunction,PRDX6,True
+5,Mitochondrial dysfunction,PTGES2,True
+5,Mitochondrial dysfunction,PTGR1,True
+5,Mitochondrial dysfunction,PTGS2,True
+5,Mitochondrial dysfunction,PUM2,True
+5,Mitochondrial dysfunction,PYCR1,True
+5,Mitochondrial dysfunction,QRSL1,True
+5,Mitochondrial dysfunction,QSOX1,True
+5,Mitochondrial dysfunction,RAB3A,True
+5,Mitochondrial dysfunction,RDH5,True
+5,Mitochondrial dysfunction,RHOT1,True
+5,Mitochondrial dysfunction,RRM1,True
+5,Mitochondrial dysfunction,RTN4IP1,True
+5,Mitochondrial dysfunction,SAMM50,True
+5,Mitochondrial dysfunction,SCD,True
+5,Mitochondrial dysfunction,SDHB,True
+5,Mitochondrial dysfunction,SDHC,True
+5,Mitochondrial dysfunction,SELENOM,True
+5,Mitochondrial dysfunction,SIRT4,True
+5,Mitochondrial dysfunction,SIRT5,True
+5,Mitochondrial dysfunction,SNCA,True
+5,Mitochondrial dysfunction,SOD1,True
+5,Mitochondrial dysfunction,SOD2,True
+5,Mitochondrial dysfunction,SOD3,True
+5,Mitochondrial dysfunction,SORD,True
+5,Mitochondrial dysfunction,SQSTM1,True
+5,Mitochondrial dysfunction,SUPV3L1,True
+5,Mitochondrial dysfunction,SURF1,True
+5,Mitochondrial dysfunction,TERT,True
+5,Mitochondrial dysfunction,TH,True
+5,Mitochondrial dysfunction,TIMM8A,True
+5,Mitochondrial dysfunction,TMX1,True
+5,Mitochondrial dysfunction,TOMM20,True
+5,Mitochondrial dysfunction,TOMM40,True
+5,Mitochondrial dysfunction,TP53,True
+5,Mitochondrial dysfunction,TRAK2,True
+5,Mitochondrial dysfunction,TXN,True
+5,Mitochondrial dysfunction,TXNRD1,True
+5,Mitochondrial dysfunction,UQCRC1,True
+5,Mitochondrial dysfunction,UQCRFS1,True
+5,Mitochondrial dysfunction,UQCRH,True
+5,Mitochondrial dysfunction,VAT1,True
+5,Mitochondrial dysfunction,WWOX,True
+5,Telomere attrition,APEX1,True
+5,Telomere attrition,ATM,True
+5,Telomere attrition,ATR,True
+5,Telomere attrition,BLM,True
+5,Telomere attrition,BRCA2,True
+5,Telomere attrition,DCLRE1C,True
+5,Telomere attrition,ERCC1,True
+5,Telomere attrition,ERCC4,True
+5,Telomere attrition,FEN1,True
+5,Telomere attrition,HSP90AA1,True
+5,Telomere attrition,HSP90AB1,True
+5,Telomere attrition,MRE11,True
+5,Telomere attrition,NBN,True
+5,Telomere attrition,PARP1,True
+5,Telomere attrition,PCNA,True
+5,Telomere attrition,PRKDC,True
+5,Telomere attrition,RAD50,True
+5,Telomere attrition,RAD51,True
+5,Telomere attrition,RECQL4,True
+5,Telomere attrition,RPA1,True
+5,Telomere attrition,RPA3,True
+5,Telomere attrition,SLX1B,True
+5,Telomere attrition,SMC5,True
+5,Telomere attrition,SP100,True
+5,Telomere attrition,TELO2,True
+5,Telomere attrition,TEP1,True
+5,Telomere attrition,TERF1,True
+5,Telomere attrition,TERF2,True
+5,Telomere attrition,TERT,True
+5,Telomere attrition,UPF1,True
+5,Telomere attrition,WRN,True
+5,Telomere attrition,XRCC1,True
+5,Telomere attrition,XRCC5,True
+5,Telomere attrition,XRCC6,True
+5,Telomere attrition,YY1,True
