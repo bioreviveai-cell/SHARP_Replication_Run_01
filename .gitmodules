@@ -1,0 +1,6 @@
+[submodule "references/original_repositories/Longevity-module"]
+	path = references/original_repositories/Longevity-module
+	url = https://github.com/BnayaGross/Longevity-module.git
+[submodule "references/original_repositories/sharp-aging"]
+	path = references/original_repositories/sharp-aging
+	url = https://github.com/BnayaGross/sharp-aging.git
